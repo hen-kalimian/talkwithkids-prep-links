@@ -169,8 +169,10 @@ body = f'''
    <li>2 משחקים דיגיטליים להקניית חומר חדש בשיטת "קוראים בקלות"</li>
    <li>הודעה מסכמת ותבנית דוח להורים</li>
    <li>שמירה של מיפויים קודמים, להמשך ולהשוואה</li>
+   <li>גישה ללא הגבלת זמן</li>
   </ul>
   <span class="deadline">{LAUNCH}</span>
+  <p class="was">במקום <s>279 ₪</s></p>
   <p class="price"><b>39</b> ₪</p>
   <button type="button" class="btn" id="buy">אני רוכשת עכשיו</button>
   <p class="buynote" id="buynote" hidden>זו טיוטה: כפתור הרכישה יחובר לתשלום אחרי האישור.</p>
@@ -181,6 +183,7 @@ body = f'''
  <h2 class="center">שאלות שעולות</h2>
  <details><summary>לאילו גילים הכלי מתאים?</summary><p>המיפוי הראשון מיועד לגן חובה ועד אמצע כיתה א'. מיפוי הבונוס מיועד לילדים מסוף כיתה א' ועד כיתה ג' שעדיין לא רכשו קריאה שוטפת.</p></details>
  <details><summary>אני אמא, האם אפשר להעביר את זה לילד שלי?</summary><p>הכלי נבנה עבור נשות חינוך וטיפול שעובדות עם יותר מילד אחד. אין איסור לרכוש את המיפוי אם את לא מגיעה מהתחום, אך אין צורך לעשות זאת.</p></details>
+ <details><summary>לכמה זמן הגישה?</summary><p>הגישה לכלי המיפוי אינה מוגבלת בזמן.</p></details>
  <details><summary>איזה ציוד צריך?</summary><p>מחשב, טאבלט או טלפון עם אינטרנט. לכתיבה מומלץ טאבלט עם עט ייעודי, ואפשר גם לכתוב בדף עם עיפרון ולצלם.</p></details>
  <details><summary>חייבים לעבור את כל המשימות במפגש אחד?</summary><p>אפשר לעצור בכל רגע, לשמור ולהמשיך מאותה שקופית בפעם הבאה.</p></details>
  <details><summary>איפה נשמרים המיפויים?</summary><p>המיפויים נשמרים במכשיר, ובהתחברות אפשר לשמור אותם גם בחשבון. כדאי לשמור לעצמך כל מיפוי גם כ-PDF או כתמונה.</p></details>
@@ -219,6 +222,7 @@ p{margin:0 0 12px}.wrap{max-width:1080px;margin:0 auto;padding:0 18px}.narrow{ma
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.trio em{font-style:normal;display:block}.trio span{background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px;text-align:center;font-weight:800;color:var(--deep)}
 .heroPhoto{max-width:420px;width:100%;margin:0 auto}
 .offer{max-width:600px;margin:0 auto;border-width:3px;background:linear-gradient(180deg,#fff,#FEF6F5)}
+.was{font:700 22px Rubik,Arial,sans-serif;color:var(--soft);margin:8px 0 0}.was s{text-decoration-thickness:2px;text-decoration-color:var(--f)}
 .price{font:800 30px Rubik,Arial;color:var(--deep);margin:0;line-height:1.2}.price b{font-size:64px}
 .buynote{margin-top:12px;font-size:15px;color:var(--deep);font-weight:700}
 .faq details{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 18px;margin-bottom:10px}.faq summary{font:800 18px Rubik,Arial;cursor:pointer}.faq details p{margin:8px 0 0}
