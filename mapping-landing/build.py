@@ -95,7 +95,9 @@ body = f'''
  {ico('key')}<h2>בשביל הילד זו הרפתקה עם כספת</h2>
  <p>בתחילת המפגש מחכה לו כספת עם הפתעה. על כל משימה שעשיתם יחד הוא מקבל ספרה, ובסוף מקיש את הקוד ופותח אותה.</p>
  <p class="keyline">הילד מתקדם בשביל הספרה הבאה, ואת רואה מה הוא יודע.</p>
- <div class="wide">{shot('journey', 'בחירת דמות והשביל ביער הקסום בתוך כלי המיפוי', 'כך זה נראה בכלי: הילד בוחר דמות ויוצא לדרך')}</div>
+ <div class="wide">{shot('journey', 'מסך הפתיחה של ההרפתקה ביער הקסום בתוך כלי המיפוי', 'כך זה מתחיל: הרפתקה ביער הקסום')}</div>
+ <div class="wide advone">{shot('adv-pack', 'אריזת תיק להרפתקה בזמן מילוי הפרטים', 'אורזים תיק בזמן שממלאים את הפרטים')}</div>
+ <div class="grid g2 mid advpair">{shot('adv-open', 'תיבת האוצר נפתחת עם קונפטי', 'תיבת האוצר נפתחת')}{shot('adv-cert', 'תעודת הרפתקנית עם שם הילדה', 'ובסוף תעודה עם השם')}</div>
 </div></section>
 
 <section class="band white"><div class="wrap">
@@ -222,6 +224,8 @@ p{margin:0 0 12px}.wrap{max-width:1080px;margin:0 auto;padding:0 18px}.narrow{ma
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.trio em{font-style:normal;display:block}.trio span{background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px;text-align:center;font-weight:800;color:var(--deep)}
 .heroPhoto{max-width:420px;width:100%;margin:0 auto}
 .offer{max-width:600px;margin:0 auto;border-width:3px;background:linear-gradient(180deg,#fff,#FEF6F5)}
+.advone{margin-top:22px}.advpair{margin-top:22px;grid-template-columns:1.5fr 1fr}.advpair .shot img{max-height:420px;width:auto;max-width:100%;margin:0 auto}
+@media(max-width:700px){.advpair{grid-template-columns:1fr}}
 .was{font:700 22px Rubik,Arial,sans-serif;color:var(--soft);margin:8px 0 0}.was s{text-decoration-thickness:2px;text-decoration-color:var(--f)}
 .price{font:800 30px Rubik,Arial;color:var(--deep);margin:0;line-height:1.2}.price b{font-size:64px}
 .buynote{margin-top:12px;font-size:15px;color:var(--deep);font-weight:700}

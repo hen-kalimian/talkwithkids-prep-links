@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>תודה על הרכישה | כלי המיפוי</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700;800&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+body{background:linear-gradient(180deg,#fff,#FEF6F5 45%,#FDE1EA);color:#27413C;font-family:"Open Sans",Arial,sans-serif;font-size:18px;line-height:1.7;min-height:100vh;text-align:center;overflow-x:hidden}
+.wrap{max-width:680px;margin:0 auto;padding:24px 18px 48px}
+.logo{height:74px;width:auto;display:block;margin:0 auto 10px}
+.chest{width:min(320px,70%);height:auto;display:block;margin:6px auto}
+h1{font:800 clamp(30px,6vw,44px)/1.25 Rubik,Arial,sans-serif;color:#B8236B;margin:8px 0 12px}
+.card{background:#fff;border:3px solid #FBC5D6;border-radius:24px;padding:22px 22px 26px;box-shadow:0 8px 24px rgba(184,35,107,.12);margin-top:18px}
+h2{font:800 23px/1.35 Rubik,Arial,sans-serif;margin:0 0 8px}
+p{margin:0 0 10px}
+.btn{display:block;width:fit-content;max-width:100%;margin:14px auto 0;background:linear-gradient(135deg,#EF406E,#F27A9B);color:#fff;text-decoration:none;font:800 19px Rubik,Arial,sans-serif;padding:13px 32px;border-radius:16px;box-shadow:0 8px 22px rgba(239,64,110,.28)}
+footer{font-size:14px;color:#6b5a66;margin-top:26px}
+.cf i{position:fixed;top:-14px;width:9px;height:14px;border-radius:3px;animation:fall linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){.cf{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <img class="logo" src="../img/logo.png" alt="חן קלימיאן, לדבר עם ילדים">
+ <img class="chest" src="../img/chest-open.png" alt="תיבת אוצר פתוחה">
+ <h1>תודה, הרכישה התקבלה!</h1>
+ <p><b>כלי המיפוי שלך, עם הבונוסים, מחכה לך.</b></p>
+ <div class="card">
+  <h2>איך נכנסים?</h2>
+  <p>הכלי נפתח בפאנל המיפוי באתר, בהתחברות עם המייל שאיתו רכשת.</p>
+  <p>הגישה לכלי אינה מוגבלת בזמן.</p>
+ </div>
+ <div class="card">
+  <h2>משהו לא נפתח?</h2>
+  <p>כתבי לי ואעזור לך להיכנס.</p>
+  <a class="btn" href="https://wa.me/972526111404" target="_blank" rel="noopener">להודעה בוואטסאפ</a>
+ </div>
+ <footer>כל הזכויות שמורות לחן קלימיאן | לדבר עם ילדים</footer>
+</div>
+<div class="cf" id="cf"></div>
+<script>
+var c=['#EF406E','#FBC5D6','#8FD3B6','#BEDDF5','#D9A441'],b=document.getElementById('cf');
+for(var i=0;i<60;i++){var e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=c[i%5];e.style.animationDuration=(2.4+Math.random()*2.4)+'s';e.style.animationDelay=Math.random()*1.2+'s';b.appendChild(e)}
+</script>
+</body>
+</html>
