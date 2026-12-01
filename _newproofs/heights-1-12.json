@@ -1,0 +1,66 @@
+{
+ "teach-new/p1D": {
+  "H": 4661,
+  "bad": 0
+ },
+ "teach-new/p2D": {
+  "H": 9733,
+  "bad": 0
+ },
+ "sale1-new/p1D": {
+  "H": 2730,
+  "bad": 0
+ },
+ "sale1-new/p2D": {
+  "H": 15050,
+  "bad": 0
+ },
+ "book-new/p2D": {
+  "H": 4365,
+  "bad": 0
+ },
+ "vaad-new/p2D": {
+  "H": 5039,
+  "bad": 0
+ },
+ "course-new/p2D": {
+  "H": 5234,
+  "bad": 0
+ },
+ "sale-new/s2D": {
+  "H": 4416,
+  "bad": 0
+ },
+ "teach-new/p1M": {
+  "H": 7425,
+  "bad": 0
+ },
+ "teach-new/p2M": {
+  "H": 9793,
+  "bad": 0
+ },
+ "sale1-new/p1M": {
+  "H": 4375,
+  "bad": 0
+ },
+ "sale1-new/p2M": {
+  "H": 17203,
+  "bad": 0
+ },
+ "book-new/p2M": {
+  "H": 5418,
+  "bad": 0
+ },
+ "vaad-new/p2M": {
+  "H": 5515,
+  "bad": 0
+ },
+ "course-new/p2M": {
+  "H": 8090,
+  "bad": 0
+ },
+ "sale-new/s2M": {
+  "H": 6137,
+  "bad": 0
+ }
+}
