@@ -1,0 +1,210 @@
+{
+ "toddler-new/p1D": {
+  "H": 4384,
+  "bad": 0
+ },
+ "toddler-new/p2D": {
+  "H": 5259,
+  "bad": 0
+ },
+ "teach-new/p1D": {
+  "H": 4594,
+  "bad": 0
+ },
+ "teach-new/p2D": {
+  "H": 9733,
+  "bad": 0
+ },
+ "teach-new/p3D": {
+  "H": 5840,
+  "bad": 0
+ },
+ "teach-new/p4D": {
+  "H": 800,
+  "bad": 0
+ },
+ "sale1-new/p1D": {
+  "H": 2730,
+  "bad": 0
+ },
+ "sale1-new/p2D": {
+  "H": 15050,
+  "bad": 0
+ },
+ "sale1-new/p3D": {
+  "H": 800,
+  "bad": 0
+ },
+ "course-new/p1D": {
+  "H": 4302,
+  "bad": 0
+ },
+ "course-new/p2D": {
+  "H": 5234,
+  "bad": 0
+ },
+ "course-new/p3D": {
+  "H": 3485,
+  "bad": 0
+ },
+ "course-new/p4D": {
+  "H": 5878,
+  "bad": 0
+ },
+ "course-new/p5D": {
+  "H": 1492,
+  "bad": 0
+ },
+ "sale-new/s1D": {
+  "H": 3990,
+  "bad": 0
+ },
+ "sale-new/s2D": {
+  "H": 4416,
+  "bad": 0
+ },
+ "sale-new/s3D": {
+  "H": 4592,
+  "bad": 0
+ },
+ "sale-new/s4D": {
+  "H": 4318,
+  "bad": 0
+ },
+ "sale-new/s5D": {
+  "H": 1102,
+  "bad": 0
+ },
+ "sale-new/s6D": {
+  "H": 1549,
+  "bad": 0
+ },
+ "book-new/p1D": {
+  "H": 7718,
+  "bad": 0
+ },
+ "book-new/p2D": {
+  "H": 4365,
+  "bad": 0
+ },
+ "book-new/p3D": {
+  "H": 800,
+  "bad": 0
+ },
+ "vaad-new/p1D": {
+  "H": 6145,
+  "bad": 0
+ },
+ "vaad-new/p2D": {
+  "H": 5039,
+  "bad": 0
+ },
+ "vaad-new/p3D": {
+  "H": 800,
+  "bad": 0
+ },
+ "toddler-new/p1M": {
+  "H": 5719,
+  "bad": 0
+ },
+ "toddler-new/p2M": {
+  "H": 6309,
+  "bad": 0
+ },
+ "teach-new/p1M": {
+  "H": 7301,
+  "bad": 0
+ },
+ "teach-new/p2M": {
+  "H": 9723,
+  "bad": 0
+ },
+ "teach-new/p3M": {
+  "H": 6728,
+  "bad": 0
+ },
+ "teach-new/p4M": {
+  "H": 800,
+  "bad": 0
+ },
+ "sale1-new/p1M": {
+  "H": 4305,
+  "bad": 0
+ },
+ "sale1-new/p2M": {
+  "H": 17133,
+  "bad": 0
+ },
+ "sale1-new/p3M": {
+  "H": 800,
+  "bad": 0
+ },
+ "course-new/p1M": {
+  "H": 6409,
+  "bad": 0
+ },
+ "course-new/p2M": {
+  "H": 8020,
+  "bad": 0
+ },
+ "course-new/p3M": {
+  "H": 4906,
+  "bad": 0
+ },
+ "course-new/p4M": {
+  "H": 7525,
+  "bad": 0
+ },
+ "course-new/p5M": {
+  "H": 1208,
+  "bad": 0
+ },
+ "sale-new/s1M": {
+  "H": 6382,
+  "bad": 0
+ },
+ "sale-new/s2M": {
+  "H": 6067,
+  "bad": 0
+ },
+ "sale-new/s3M": {
+  "H": 5914,
+  "bad": 0
+ },
+ "sale-new/s4M": {
+  "H": 5793,
+  "bad": 0
+ },
+ "sale-new/s5M": {
+  "H": 1209,
+  "bad": 0
+ },
+ "sale-new/s6M": {
+  "H": 1247,
+  "bad": 0
+ },
+ "book-new/p1M": {
+  "H": 9340,
+  "bad": 0
+ },
+ "book-new/p2M": {
+  "H": 5348,
+  "bad": 0
+ },
+ "book-new/p3M": {
+  "H": 800,
+  "bad": 0
+ },
+ "vaad-new/p1M": {
+  "H": 7015,
+  "bad": 0
+ },
+ "vaad-new/p2M": {
+  "H": 5445,
+  "bad": 0
+ },
+ "vaad-new/p3M": {
+  "H": 800,
+  "bad": 0
+ }
+}
