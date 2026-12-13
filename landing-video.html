@@ -40,20 +40,6 @@
     <button id="snd" class="snd" type="button" aria-label="הפעלת קול"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-9v2.1a7 7 0 0 1 0 13.8V21a9 9 0 0 0 0-18Z"/></svg>לחצי להפעלת קול</button>
   </div>
 </div>
-<script>
-  (function () {
-    var v = document.getElementById('v'), b = document.getElementById('snd');
-    // never starts with sound: the picture starts muted when this section is reached, sound only after a click
-    var seen = false;
-    v.muted = true; v.removeAttribute('autoplay'); b.style.display = 'flex';
-    function go() { var q = v.play(); if (q && q.catch) q.catch(function () {}); }
-    function unmute() { v.muted = false; v.volume = 1; b.style.display = 'none'; if (v.paused) go(); }
-    b.addEventListener('click', unmute);
-    v.addEventListener('volumechange', function () { if (!v.muted) b.style.display = 'none'; });
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !seen && !document.hidden) { seen = true; go(); } }); }, { threshold: 0.3 }).observe(v);
-    } else { seen = true; go(); }
-  })();
-</script>
+<script>/*vis-play*/(function(){var v=document.getElementById('v'),b=document.getElementById('snd');if(!v)return;v.removeAttribute('autoplay');v.muted=true;v.pause();if(b){b.style.display='flex';b.addEventListener('click',function(){v.muted=false;v.volume=1;b.style.display='none';var q=v.play();if(q&&q.catch)q.catch(function(){})});v.addEventListener('volumechange',function(){if(!v.muted)b.style.display='none'})}if(!('IntersectionObserver'in window))return;var on=false,held=false;new IntersectionObserver(function(es){var n=es[es.length-1].intersectionRatio>=0.55;if(n===on)return;on=n;if(n){if(!held&&!document.hidden){var q=v.play();if(q&&q.catch)q.catch(function(){})}}else{held=v.paused&&v.currentTime>0.3;v.pause()}},{threshold:[0,0.6]}).observe(v)})();</script>
 </body>
 </html>

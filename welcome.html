@@ -41,20 +41,6 @@
   </div>
   <div class="top"><a class="btn" target="_top" href="https://www.talkwithkids.co.il/welcome-0">לכל הקישורים החשובים</a></div>
 </div>
-<script>
-  (function () {
-    var v = document.getElementById('v'), b = document.getElementById('snd');
-    // never starts with sound: the picture starts muted when this section is reached, sound only after a click
-    var seen = false;
-    v.muted = true; v.removeAttribute('autoplay'); b.style.display = 'flex';
-    function go() { var q = v.play(); if (q && q.catch) q.catch(function () {}); }
-    function unmute() { v.muted = false; v.volume = 1; b.style.display = 'none'; if (v.paused) go(); }
-    b.addEventListener('click', unmute);
-    v.addEventListener('volumechange', function () { if (!v.muted) b.style.display = 'none'; });
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !seen && !document.hidden) { seen = true; go(); } }); }, { threshold: 0.3 }).observe(v);
-    } else { seen = true; go(); }
-  })();
-</script>
+<script>/*vis-play*/(function(){var v=document.getElementById('v'),b=document.getElementById('snd');if(!v)return;v.removeAttribute('autoplay');v.muted=true;v.pause();if(b){b.style.display='flex';b.addEventListener('click',function(){v.muted=false;v.volume=1;b.style.display='none';var q=v.play();if(q&&q.catch)q.catch(function(){})});v.addEventListener('volumechange',function(){if(!v.muted)b.style.display='none'})}if(!('IntersectionObserver'in window))return;var on=false,held=false;new IntersectionObserver(function(es){var n=es[es.length-1].intersectionRatio>=0.55;if(n===on)return;on=n;if(n){if(!held&&!document.hidden){var q=v.play();if(q&&q.catch)q.catch(function(){})}}else{held=v.paused&&v.currentTime>0.3;v.pause()}},{threshold:[0,0.6]}).observe(v)})();</script>
 </body>
 </html>

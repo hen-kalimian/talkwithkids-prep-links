@@ -86,7 +86,7 @@ summary{font-weight:700;cursor:pointer;font-family:Rubik,sans-serif}
       <div class="note">בלי התחייבות. אפשר לבטל מתי שרוצים.</div>
     </div>
     <div>
-      <div class="vid"><video id="v" controls autoplay muted playsinline preload="auto" poster="https://hen-kalimian.github.io/writing-games/mom-club-home/video/club-welcome-poster.jpg" src="https://hen-kalimian.github.io/writing-games/mom-club-home/video/club-welcome-4.mp4" title="ברוכה הבאה למועדון האימהות"></video><button id="snd" class="snd" type="button"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-9v2.1a7 7 0 0 1 0 13.8V21a9 9 0 0 0 0-18Z"/></svg>לחצי להפעלת קול</button></div>
+      <div class="vid"><video id="v" controls muted playsinline preload="auto" poster="https://hen-kalimian.github.io/writing-games/mom-club-home/video/club-welcome-poster.jpg" src="https://hen-kalimian.github.io/writing-games/mom-club-home/video/club-welcome-4.mp4" title="ברוכה הבאה למועדון האימהות"></video><button id="snd" class="snd" type="button"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-9v2.1a7 7 0 0 1 0 13.8V21a9 9 0 0 0 0-18Z"/></svg>לחצי להפעלת קול</button></div>
       <p class="center sign">חן קלימיאן<br><span style="font-weight:600;color:var(--ink-soft)">קלינאית תקשורת ומדריכת הורים מוסמכת, אמא לארבעה</span></p>
     </div>
   </div>
@@ -130,7 +130,7 @@ summary{font-weight:700;cursor:pointer;font-family:Rubik,sans-serif}
     <p class="sign">שלך, חן</p></div></div></div>
 </section>
 
-<script>(function(){var v=document.getElementById('v'),b=document.getElementById('snd');if(!v)return;function un(){v.muted=false;v.volume=1;b.style.display='none';if(v.paused){var q=v.play();if(q&&q.catch)q.catch(function(){})}}b.addEventListener('click',un);v.addEventListener('volumechange',function(){if(!v.muted)b.style.display='none'});v.muted=false;var p=v.play();function mu(){v.muted=true;var q=v.play();if(q&&q.catch)q.catch(function(){});b.style.display='flex'}if(p&&p.catch)p.catch(mu);else if(v.paused)mu()})();</script>
+<script>/*vis-play*/(function(){var v=document.getElementById('v'),b=document.getElementById('snd');if(!v)return;v.removeAttribute('autoplay');v.muted=true;v.pause();if(b){b.style.display='flex';b.addEventListener('click',function(){v.muted=false;v.volume=1;b.style.display='none';var q=v.play();if(q&&q.catch)q.catch(function(){})});v.addEventListener('volumechange',function(){if(!v.muted)b.style.display='none'})}if(!('IntersectionObserver'in window))return;var on=false,held=false;new IntersectionObserver(function(es){var n=es[es.length-1].intersectionRatio>=0.55;if(n===on)return;on=n;if(n){if(!held&&!document.hidden){var q=v.play();if(q&&q.catch)q.catch(function(){})}}else{held=v.paused&&v.currentTime>0.3;v.pause()}},{threshold:[0,0.6]}).observe(v)})();</script>
 <!--anim-29-10--><style id="anim-css">
 .rv{opacity:0;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease}
 .rv.in{opacity:1;transform:none}
