@@ -3,8 +3,9 @@ import fs from 'node:fs';
 import { createRequire } from 'node:module';
 const require = createRequire('C:/Users/USER/yy/wixauth/package.json');
 const { chromium } = require('playwright-core');
-const DIRS = ['teach-new', 'sale1-new', 'course-new', 'sale-new', 'book-new', 'vaad-new', 'toddler-new'];
-const out = {};
+const DIRS = process.argv[2] ? process.argv[2].split(',') : ['teach-new', 'sale1-new', 'course-new', 'sale-new', 'book-new', 'vaad-new', 'toddler-new'];
+const F = '_newproofs/heights-13-12.json';
+const out = process.argv[2] && fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : {};
 const b = await chromium.launch({ channel: 'chrome', headless: true });
 try {
   const pg = await b.newPage();
