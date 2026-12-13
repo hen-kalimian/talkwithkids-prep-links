@@ -87,6 +87,70 @@ p{margin:0 0 12px}.wrap{max-width:1040px;margin:0 auto;padding:0 18px}.center{te
 .yindex a{color:#1b1b00}.yih{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.yih button{background:#1b1b00;color:#FFF700;border:0;border-radius:20px;padding:6px 16px;font-weight:800;font-family:Rubik,sans-serif;cursor:pointer}
 .sev{display:inline-block;border:2px solid #1b1b00;border-radius:12px;padding:0 8px;font-size:14px}.sev.c{background:#1b1b00;color:#FFF700}
 .banner{background:#27413C;color:#fff;text-align:center;padding:8px 12px;font-size:14px}
+</style><style id="clean">
+/* 13.12.26: fewer boxes; sections are told apart by full-width colour bands */
+.band{padding:52px 0 !important}
+.band.white,.band.white.hero{background:#fff !important}
+.band.pink,.band.pink.hero{background:#FDEAF0 !important}
+.band.mint{background:#E9F6F0 !important}
+.band.sky,.band.giftbg{background:#EAF4FC !important}
+.band.hero{padding-top:28px !important}
+.band.dlband{padding:8px 0 22px !important}.band.fineband{padding:8px 0 18px !important}
+.band h2:after{content:'';display:block;width:56px;height:4px;border-radius:4px;background:#EF406E;margin:10px auto 0}
+.card,.mech,.cmpcol,.faq details,.tri li,.trio span,.icrow,.step,.ticks li,.inclg>div,.gives,.bridge,.badge,.guarband .guar{background:transparent !important;border:0 !important;box-shadow:none !important}
+.card,.mech{padding-left:0 !important;padding-right:0 !important;padding-top:6px !important;padding-bottom:6px !important}
+.icrow,.step,.inclg>div{border-radius:0 !important;padding:12px 2px !important;border-bottom:1px solid rgba(184,35,107,.16) !important}
+.icrows>.icrow:last-child,.steps>.step:last-child{border-bottom:0 !important}
+.ticks li{padding-top:2px !important;padding-bottom:2px !important}.ticks li:before{top:2px !important}
+.trio span,.badge,.gives{padding-left:0 !important;padding-right:0 !important}
+.faq details{border-radius:0 !important;border-bottom:1px solid rgba(184,35,107,.22) !important;margin-bottom:0 !important;padding:14px 2px !important}
+.cmpcol{border-radius:0 !important;padding:10px 14px !important}.cmpcol.new{border-inline-start:3px solid #EF406E !important}
+.guarband .guar{padding:4px 0 !important}
+.heroImg img,.heroImg .pointer,.shot img,.vbox,.pv,.welcome,.ilana iframe{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important;border-radius:16px !important}
+.th{box-shadow:none !important}
+.stat{border:0 !important;box-shadow:none !important}
+.yn{display:none}
+figure.shot{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important;border-radius:16px !important}
+.vid{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important}
+.zbonus,.priceBox,.pstat{background:transparent !important;border:0 !important;box-shadow:none !important}
+.stat{background:transparent !important}
+.tiers li,.checks li{background:transparent !important;border:0 !important;box-shadow:none !important;border-radius:0 !important;border-bottom:1px solid rgba(184,35,107,.16) !important}
+.tiers li:last-child,.checks li:last-child{border-bottom:0 !important}
+/* spacing: pictures, videos and text never touch (Hen 13.12.26) */
+.wrap>*+*{margin-top:28px !important}
+.wrap>.kicker+h2,.wrap>.ico+h2,.wrap>.ico+.kicker{margin-top:6px !important}
+h2{margin-bottom:24px !important}.truth{margin-bottom:26px !important}
+.grid{gap:24px !important}
+.grid.proofs{column-gap:24px !important}
+.grid.proofs .shot,.carousel .shot{margin-bottom:24px !important}
+.proofs.snap{gap:24px !important}
+.cap{margin-top:10px !important;margin-bottom:26px !important}
+.methsub{margin-top:22px !important;margin-bottom:22px !important}
+.vwrap,.pvwrap{margin-top:24px !important;margin-bottom:24px !important}
+.heroImg{margin-top:20px !important;margin-bottom:20px !important}
+.portrait{margin-top:24px !important}
+.vid{margin-bottom:24px !important}
+.th2{margin-bottom:22px !important}
+a.btn{margin-top:24px}
+/* big photo: half width on the left, screenshots on the right */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:34px}
+.duo>figure{margin:0 !important;max-width:none}
+.duo>.grid.proofs{column-count:2 !important;margin:0 !important}
+.duo>.grid.proofs.snap{display:block !important}
+.duo>.grid.proofs .shot{margin:0 0 24px !important}
+@media(max-width:760px){.duo{grid-template-columns:1fr;gap:26px}.duo>figure{order:-1}.duo>.grid.proofs{column-count:1 !important}}
+.hero .heroImg,.heroGrid .heroImg,.hero.band .heroImg{margin:22px 0 !important}
+p:has(+figure),p:has(+.grid),p:has(+img){margin-bottom:24px !important}
+figure+p,img+p,.grid+p,.vbox+p:not(.cap){margin-top:24px !important}
+.vrow,.vids,.vids2,.vids5{gap:28px !important}
+@media(max-width:760px){.proofs.snap .shot{margin-bottom:0 !important}}
+.stack{display:flex;flex-direction:column;gap:24px !important}.stack>*{margin:0 !important}
+.payrow{margin-top:24px !important}.micro{margin-top:14px !important}
+
+/* no text touching a picture */
+figure.shot,p+figure.shot,p+figure,p+img{margin-top:24px!important}
+.grid figure.shot,.duo figure.shot{margin-top:0!important}
+video+p.cap,.wrap .vbox+p.cap{margin-top:18px!important}
 </style></head><body><section class="band white"><div class="wrap"><div class="center"><h2>בטח שאלת את עצמך...</h2></div><div class="faq"><details><summary>מסכים מזיקים לילדים לא?</summary><p>שימוש במסך לפני גיל שנתיים אכן ידוע כמזיק ולכן בתוכנית הזה משתתפים ילדים רק מגיל 4 והשימוש במסך לאורך התוכנית הוא מוגבל לפי מה שההורה מרגיש שנכון לילד שלו. מספיק לשחק במשחק הדיגיטלי פעם בשבוע והילד שלך ילמד את הנושא השבועי. תרגול ממוקד כמו שתיארתי הוא לחלוטין לא מזיק ואם כבר מתאפשר זמן מסך אז למה לא להמיר חלק ממנו לזמן חינוכי ואיכותי?</p></details><details><summary>אין לי זמן לעצמי אז איך אני אתחיל ללמד את הילד שלי?</summary><p>זה הילד שלך וזו האחריות שלך לעזור לו, וברור שזה קשה, גם אני אמא (ל-4 בנים שובבים), ומתרוצצת בין טיפולים ומשימות כי ככה זה, החיים הם לופ! אני בניתי את התכנית לאימהות כמונו, כי אם היה לך זמן כנראה שהוא כבר היה לומד את כל מה שצריך, אבל אין לך, ולכן בתכנית הכל קצר וממוקד כדי שתוכלי בזמן קצר למנוע מהילד שלך תסכול וחוסר ביטחון שיתגלגל לכדי קשיי למידה משמעותיים יותר ככל שהוא יגדל. זה הזמן, עכשיו המוח שלו גמיש ומוכן, ואת צריכה עכשיו להראות לו את הדרך ולעשות משהו חדש שישנה לו את החיים. תני לו הזדמנות.</p></details><details><summary>אני חוששת שארכוש את התוכנית ובסוף לא אשתתף</summary><p>לא סתם כולם מדברים על תכנית הליווי שלי! היא כרטיס הביקור שלי. ההצלחה שלך היא ההצלחה שלי ואני הגעתי לעולם הזה עם שליחות! אני אדאג באופן אישי להצלחה של הילד שלך! בנוסף בדיוק בשביל זה הוספתי את חוברת המעקב וההדרכות המוקלטות לצפייה בזמנך.</p><p>בחוברת המעקב תמצאי טיפים ורעיונות לכל שלב וטבלאות מעקב פשוטות באמצעותן תוכלי לעקוב אחר ההתקדמות שלך, בנוסף לכך, לאורך התוכנית אני יוצרת איתך קשר 3 פעמים לפחות. בתחילת, באמצע ובסוף התהליך ומספר הטלפון האישי שלי לשירותך עם מענה מלא כמעט בכל שעה ביום!</p></details><details><summary>לא ממש הבנתי, איך מתפעלים את כל זה?</summary><p>ברגע שתרשמי את תקבלי הודעת וואטסאפ ומייל ובהם כל מה שאת צריכה לדעת כדי להיכנס לתוכנית שלך. אל דאגה, המערכת מאוד פשוטה וידידותית למשתמש גם למי שאין לו מושג טכנולוגי. לאחר ההרשמה אני אוודא מולך שהתחברת, אוודא שהכל ברור ואשלח אלייך את הערכה.</p></details><details><summary>ומה אם הילד כבר בכיתה גבוהה יותר ועדיין מתקשה לקרוא?</summary><p>התוכנית עוזרת גם לילדים בכיתות גבוהות יותר שעדיין לא רכשו את הקריאה. בשיחה נבדוק יחד מה נכון לו.</p></details></div></div></section><section class="band mint"><div class="wrap"><div class="center"><h2>ומה הילדים בתוכנית מרגישים?</h2></div><div class="carousel"><figure class="shot"><img src="img/cr_34.jpg" alt="הילדה נהנית הכנה המלצה_edited_edited.jpg"></figure><figure class="shot"><img src="img/ul_35.jpg" alt="כיתות גבוהות קריאה המלצה.jpg"></figure><figure class="shot"><img src="https://static.wixstatic.com/media/57b054_654056094c6a4f91aab6ce70a4e27608~mv2.jpg" alt="הילד קורא מושלם מהסרטונים המלצה_edited.j"></figure><figure class="shot"><img src="img/cr_37.jpg" alt="הילד לא מוותר המלצה.jpg"></figure><figure class="shot"><img src="img/cr_38.jpg" alt="לא מוותר בחופשה המלצה.jpg"></figure><figure class="shot"><img src="img/cr_39.jpg" alt="זמן איכות המלצה.jpg"></figure><figure class="shot"><img src="img/cr_40.jpg" alt="המלצה קריאה.jpg"></figure><figure class="shot"><img src="https://static.wixstatic.com/media/57b054_3c547b9c47ee472ba2d996e56994a18e~mv2.jpg" alt="המלצה: תוכנית אחת שקידמה את הילד"></figure></div></div></section><section class="band pink"><div class="wrap"><img class="ico" src="img/art/gift.png" alt=""><h2 class="center">התוכנית שעזרה לילדים לעלות לכיתה א׳ מלאי ביטחון</h2><p class="center closer">בהטבה לזמן מוגבל - לא סתם הגעת עד כאן</p></div></section><script>(function(){try{function il(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jerusalem'}))}var n=il();var s=new Date(n.getFullYear(),n.getMonth(),n.getDate());s.setDate(s.getDate()+(6-s.getDay()+7)%7);var t=s.getDate()+'.'+(s.getMonth()+1)+'.'+String(s.getFullYear()).slice(2);document.querySelectorAll('[data-promo-date]').forEach(function(e){e.textContent=t})}catch(e){}})();</script>
 <!--anim-29-10--><style id="anim-css">
 .rv{opacity:0;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease}

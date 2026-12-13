@@ -87,11 +87,75 @@ p{margin:0 0 12px}.wrap{max-width:1040px;margin:0 auto;padding:0 18px}.center{te
 .yindex a{color:#1b1b00}.yih{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.yih button{background:#1b1b00;color:#FFF700;border:0;border-radius:20px;padding:6px 16px;font-weight:800;font-family:Rubik,sans-serif;cursor:pointer}
 .sev{display:inline-block;border:2px solid #1b1b00;border-radius:12px;padding:0 8px;font-size:14px}.sev.c{background:#1b1b00;color:#FFF700}
 .banner{background:#27413C;color:#fff;text-align:center;padding:8px 12px;font-size:14px}
+</style><style id="clean">
+/* 13.12.26: fewer boxes; sections are told apart by full-width colour bands */
+.band{padding:52px 0 !important}
+.band.white,.band.white.hero{background:#fff !important}
+.band.pink,.band.pink.hero{background:#FDEAF0 !important}
+.band.mint{background:#E9F6F0 !important}
+.band.sky,.band.giftbg{background:#EAF4FC !important}
+.band.hero{padding-top:28px !important}
+.band.dlband{padding:8px 0 22px !important}.band.fineband{padding:8px 0 18px !important}
+.band h2:after{content:'';display:block;width:56px;height:4px;border-radius:4px;background:#EF406E;margin:10px auto 0}
+.card,.mech,.cmpcol,.faq details,.tri li,.trio span,.icrow,.step,.ticks li,.inclg>div,.gives,.bridge,.badge,.guarband .guar{background:transparent !important;border:0 !important;box-shadow:none !important}
+.card,.mech{padding-left:0 !important;padding-right:0 !important;padding-top:6px !important;padding-bottom:6px !important}
+.icrow,.step,.inclg>div{border-radius:0 !important;padding:12px 2px !important;border-bottom:1px solid rgba(184,35,107,.16) !important}
+.icrows>.icrow:last-child,.steps>.step:last-child{border-bottom:0 !important}
+.ticks li{padding-top:2px !important;padding-bottom:2px !important}.ticks li:before{top:2px !important}
+.trio span,.badge,.gives{padding-left:0 !important;padding-right:0 !important}
+.faq details{border-radius:0 !important;border-bottom:1px solid rgba(184,35,107,.22) !important;margin-bottom:0 !important;padding:14px 2px !important}
+.cmpcol{border-radius:0 !important;padding:10px 14px !important}.cmpcol.new{border-inline-start:3px solid #EF406E !important}
+.guarband .guar{padding:4px 0 !important}
+.heroImg img,.heroImg .pointer,.shot img,.vbox,.pv,.welcome,.ilana iframe{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important;border-radius:16px !important}
+.th{box-shadow:none !important}
+.stat{border:0 !important;box-shadow:none !important}
+.yn{display:none}
+figure.shot{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important;border-radius:16px !important}
+.vid{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important}
+.zbonus,.priceBox,.pstat{background:transparent !important;border:0 !important;box-shadow:none !important}
+.stat{background:transparent !important}
+.tiers li,.checks li{background:transparent !important;border:0 !important;box-shadow:none !important;border-radius:0 !important;border-bottom:1px solid rgba(184,35,107,.16) !important}
+.tiers li:last-child,.checks li:last-child{border-bottom:0 !important}
+/* spacing: pictures, videos and text never touch (Hen 13.12.26) */
+.wrap>*+*{margin-top:28px !important}
+.wrap>.kicker+h2,.wrap>.ico+h2,.wrap>.ico+.kicker{margin-top:6px !important}
+h2{margin-bottom:24px !important}.truth{margin-bottom:26px !important}
+.grid{gap:24px !important}
+.grid.proofs{column-gap:24px !important}
+.grid.proofs .shot,.carousel .shot{margin-bottom:24px !important}
+.proofs.snap{gap:24px !important}
+.cap{margin-top:10px !important;margin-bottom:26px !important}
+.methsub{margin-top:22px !important;margin-bottom:22px !important}
+.vwrap,.pvwrap{margin-top:24px !important;margin-bottom:24px !important}
+.heroImg{margin-top:20px !important;margin-bottom:20px !important}
+.portrait{margin-top:24px !important}
+.vid{margin-bottom:24px !important}
+.th2{margin-bottom:22px !important}
+a.btn{margin-top:24px}
+/* big photo: half width on the left, screenshots on the right */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:34px}
+.duo>figure{margin:0 !important;max-width:none}
+.duo>.grid.proofs{column-count:2 !important;margin:0 !important}
+.duo>.grid.proofs.snap{display:block !important}
+.duo>.grid.proofs .shot{margin:0 0 24px !important}
+@media(max-width:760px){.duo{grid-template-columns:1fr;gap:26px}.duo>figure{order:-1}.duo>.grid.proofs{column-count:1 !important}}
+.hero .heroImg,.heroGrid .heroImg,.hero.band .heroImg{margin:22px 0 !important}
+p:has(+figure),p:has(+.grid),p:has(+img){margin-bottom:24px !important}
+figure+p,img+p,.grid+p,.vbox+p:not(.cap){margin-top:24px !important}
+.vrow,.vids,.vids2,.vids5{gap:28px !important}
+@media(max-width:760px){.proofs.snap .shot{margin-bottom:0 !important}}
+.stack{display:flex;flex-direction:column;gap:24px !important}.stack>*{margin:0 !important}
+.payrow{margin-top:24px !important}.micro{margin-top:14px !important}
+
+/* no text touching a picture */
+figure.shot,p+figure.shot,p+figure,p+img{margin-top:24px!important}
+.grid figure.shot,.duo figure.shot{margin-top:0!important}
+video+p.cap,.wrap .vbox+p.cap{margin-top:18px!important}
 </style></head><body><section class="band mint"><div class="wrap"><div class="grid g2 center-i"><div class="card"><img class="ico" src="img/art/gift.png" alt=""><span class="kicker">בונוס למשתתפי התוכנית</span><h2>מארז הכנה לכיתה א' חלומי עד הבית</h2><p>בהרשמתך תקבלי את המארז ובתוכו - חוברת הליווי להורים, שתאפשר לך להתקדם גם אם לא היה לך זמן לצפות בהדרכות המוקלטות. בחוברת תוכלי לקרוא את תקצירי ההדרכות ולעקוב אחר התקדמותכם בשלבים.</p></div><figure class="shot"><img src="https://static.wixstatic.com/media/57b054_1f9a77fe5580442caff1f0ac05ee62aa~mv2.jpg" alt="מה יש בערכת ההכנה לכיתה א"></figure></div></div></section><section class="band white"><div class="wrap"><div class="card"><h2>למי התוכנית מתאימה?</h2><ul class="ticks"><li>לאימהות עסוקות שלמרות זאת מוכנות להקדיש לילד 15 דקות בשבוע</li><li>לאימהות שעדיין לא יודעות איך ללמד את הילד שלהן קריאה ואותיות בדרך מהנה</li><li>לאימהות לילדים שאוהבים מסכים ומשחקים וחשוב להן שהילד שלהן יגיע לכיתה א' ביתרון</li><li>לאימהות שחשוב להן שהילד יתחיל את ביה"ס ביתרון כדי להעניק לו ביטחון עצמי ומוטיבציה</li><li>לאימהות שיש לילד שלהן קושי רגשי או חברתי או לימודי ורוצות שהילד יגיע עם ביטחון עצמי למרות כל אלו</li></ul></div></div></section><section class="band sky"><div class="wrap"><div class="center"><h2>עוד סרטון שאמא שלחה לי:</h2></div><div class="vwrap"><div class="vbox fit " style="--ar:0.8571"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_f10acf5b63be49febcab2aa4df8db091f000.jpg" style="aspect-ratio:480/560;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_f10acf5b63be49febcab2aa4df8db091/360p/mp4/file.mp4"></video></div></div></div></section><section class="band white"><div class="wrap"><div class="grid g2 center-i"><figure class="shot"><img src="https://static.wixstatic.com/media/57b054_fc70341df6784806965eda0f5b9f2100~mv2.jpg" alt="חן הקלינאית מחזיקה ערכות לימוד אותיות הכנה לכיתה א"></figure><div><h2>אני חן קלימיאן קלינאית תקשורת B.A</h2><p>אני מטפלת ומאבחנת ילדים בגילאי 2-8 שנים, עובדת ומדריכה בגני חינוך מיוחד מטעם משרד החינוך ובעלת קליניקה פרטית. אני מרצה ומדריכה הורים, גננות וקלינאי תקשורת ולאורך 12 שנות עבודתי כקלינאית תקשורת מוסמכת עם רישיון משרד הבריאות, עזרתי למעל 28,000 ילדים להגיע לכיתה א' עם ביטחון עצמי ובנקודת הפתיחה הטובה ביותר עבורם.</p>
 <p>הכל התחיל מהילדים הפרטיים שלי, אני אמא לארבעה, ביניהם דניאל המתוק עם הפרעת קשב וריכוז שלומד כיום בכיתה ו'. מכיוון שידעתי שיכולים לצוץ קשיים בביה"ס, החלטתי שאני אעשה כל מה שצריך כדי לקדם אותו ולהביא אותו ביתרון לכיתה א', כדי שילמד לקרוא בקלות ויראה שהוא טוב לפחות כמו כולם.</p>
 <p>אבל... החלום שלי לא הצליח להתממש כי הוא שנא לשבת וללמוד. הוא הצליח לפתור בחוברות עבודה רק כמה דפים כי זה לא עניין אותו.</p>
 <p>אז מה עשיתי?</p>
-<p>ספרי לי עוד...</p></div></div></div></section><section class="band pink"><div class="wrap"><div class="center"><h2>מה חושבות האימהות שהצטרפו לתוכנית?</h2></div><div class="vrow" style="--vh:270px"><div><div class="vbox fit " style="--ar:0.8333"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_d0e86440257e498fa74aa242ee84ad34f000.jpg" style="aspect-ratio:600/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_d0e86440257e498fa74aa242ee84ad34/720p/mp4/file.mp4"></video></div><p class="cap">שיר גמזו - אמא לשניים ומדריכת גננות</p></div><div><div class="vbox fit " style="--ar:1.3444"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_ca993d35946a4f4b88935884b8e45691f000.jpg" style="aspect-ratio:968/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_6e25ba7eb78d46a4922700379dfe9e95/720p/mp4/file.mp4"></video></div><p class="cap">שירן עבודיאן - אמא לשניים</p></div><div><div class="vbox fit " style="--ar:1.3444"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_6e25ba7eb78d46a4922700379dfe9e95f000.jpg" style="aspect-ratio:968/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_ca993d35946a4f4b88935884b8e45691/720p/mp4/file.mp4"></video></div><p class="cap">לפני התוכנית דורון היה ילד שלא הצליח ללמוד ארבע אותיות ותוך חודש וחצי הוא הפך לילד שהגננת המליצה עליו  למבחני קבלה לבית הספר הכי טוב באיזור והוא עבר את המבחן בקלות!</p></div><div><div class="vbox fit " style="--ar:1.1667"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_4e2b746935e942ab930a8c2135686bc5f000.jpg" style="aspect-ratio:840/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_4e2b746935e942ab930a8c2135686bc5/720p/mp4/file.mp4"></video></div><p class="cap">אילנה ינאו</p></div><div><div class="vbox fit" style="--ar:0.75"><video controls preload="none" playsinline poster="https://hen-kalimian.github.io/talkwithkids-prep-links/course-new/vid/ilana.jpg" style="aspect-ratio:3/4;object-fit:cover" src="https://hen-kalimian.github.io/talkwithkids-prep-links/course-new/vid/ilana_cap.mp4?v=3"></video></div><p class="cap">אילנה ינאו</p></div></div><p class="truth">עוד הודעות שקיבלתי:</p><div class="grid g3 proofs"><figure class="shot"><img src="img/cr_30.jpg" alt="WhatsApp Image 2023-08-17 at 09.23_edite"></figure><figure class="shot"><img src="img/cr_31.jpg" alt="המלצה ליאת_edited.jpg"></figure><figure class="shot"><img src="https://static.wixstatic.com/media/57b054_69a25e3d171a465e9a31dc80f11fce69~mv2.jpg" alt="המלצה7_edited.jpg"></figure></div></div></section><script>(function(){try{function il(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jerusalem'}))}var n=il();var s=new Date(n.getFullYear(),n.getMonth(),n.getDate());s.setDate(s.getDate()+(6-s.getDay()+7)%7);var t=s.getDate()+'.'+(s.getMonth()+1)+'.'+String(s.getFullYear()).slice(2);document.querySelectorAll('[data-promo-date]').forEach(function(e){e.textContent=t})}catch(e){}})();</script>
+<p>ספרי לי עוד...</p></div></div></div></section><section class="band pink"><div class="wrap"><div class="center"><h2>מה חושבות האימהות שהצטרפו לתוכנית?</h2></div><div class="vrow" style="--vh:270px"><div><div class="vbox fit " style="--ar:0.8333"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_d0e86440257e498fa74aa242ee84ad34f000.jpg" style="aspect-ratio:600/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_d0e86440257e498fa74aa242ee84ad34/720p/mp4/file.mp4"></video></div><p class="cap">שיר גמזו - אמא לשניים ומדריכת גננות</p></div><div><div class="vbox fit " style="--ar:1.3444"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_ca993d35946a4f4b88935884b8e45691f000.jpg" style="aspect-ratio:968/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_6e25ba7eb78d46a4922700379dfe9e95/720p/mp4/file.mp4"></video></div><p class="cap">שירן עבודיאן - אמא לשניים</p></div><div><div class="vbox fit " style="--ar:1.3444"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_6e25ba7eb78d46a4922700379dfe9e95f000.jpg" style="aspect-ratio:968/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_ca993d35946a4f4b88935884b8e45691/720p/mp4/file.mp4"></video></div><p class="cap">לפני התוכנית דורון היה ילד שלא הצליח ללמוד ארבע אותיות ותוך חודש וחצי הוא הפך לילד שהגננת המליצה עליו  למבחני קבלה לבית הספר הכי טוב באיזור והוא עבר את המבחן בקלות!</p></div><div><div class="vbox fit " style="--ar:1.1667"><video controls preload="none" playsinline poster="https://static.wixstatic.com/media/57b054_4e2b746935e942ab930a8c2135686bc5f000.jpg" style="aspect-ratio:840/720;object-fit:cover;object-position:50.0% 50%" src="https://video.wixstatic.com/video/57b054_4e2b746935e942ab930a8c2135686bc5/720p/mp4/file.mp4"></video></div><p class="cap">אילנה ינאו</p></div><div><div class="vbox fit" style="--ar:0.75"><video controls preload="none" playsinline poster="https://hen-kalimian.github.io/talkwithkids-prep-links/course-new/vid/ilana.jpg" style="aspect-ratio:3/4;object-fit:cover" src="https://hen-kalimian.github.io/talkwithkids-prep-links/course-new/vid/ilana_cap.mp4?v=3"></video></div><p class="cap">אילנה ינאו</p></div></div><p class="truth">עוד הודעות שקיבלתי:</p><div class="grid g3 proofs"><figure class="shot"><img src="img/cr_30.jpg" alt="WhatsApp Image 2023-08-17 at 09.23_edite"></figure><figure class="shot"><img src="img/cr_31.jpg" alt="המלצה ליאת_edited.jpg"></figure><figure class="shot"><img src="https://static.wixstatic.com/media/57b054_69a25e3d171a465e9a31dc80f11fce69~mv2.jpg" alt="המלצה7_edited.jpg"></figure></div><p class="cap"><b>ומה כתבו לי בגוגל:</b></p><div class="grid g3 proofs"><figure class="shot"><img src="img/g2-shira.jpg" alt=""></figure><figure class="shot"><img src="img/g2-sari.jpg" alt=""></figure><figure class="shot"><img src="img/g2-noa.jpg" alt=""></figure></div></div></section><script>(function(){try{function il(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jerusalem'}))}var n=il();var s=new Date(n.getFullYear(),n.getMonth(),n.getDate());s.setDate(s.getDate()+(6-s.getDay()+7)%7);var t=s.getDate()+'.'+(s.getMonth()+1)+'.'+String(s.getFullYear()).slice(2);document.querySelectorAll('[data-promo-date]').forEach(function(e){e.textContent=t})}catch(e){}})();</script>
 <!--anim-29-10--><style id="anim-css">
 .rv{opacity:0;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease}
 .rv.in{opacity:1;transform:none}
