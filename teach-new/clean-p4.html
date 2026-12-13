@@ -126,6 +126,47 @@ body{background:transparent}</style><style id="clean">
 .th{box-shadow:none !important}
 .stat{border:0 !important;box-shadow:none !important}
 .yn{display:none}
+figure.shot{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important;border-radius:16px !important}
+.vid{border:0 !important;box-shadow:0 6px 18px rgba(39,65,60,.09) !important}
+.zbonus,.priceBox,.pstat{background:transparent !important;border:0 !important;box-shadow:none !important}
+.stat{background:transparent !important}
+.tiers li,.checks li{background:transparent !important;border:0 !important;box-shadow:none !important;border-radius:0 !important;border-bottom:1px solid rgba(184,35,107,.16) !important}
+.tiers li:last-child,.checks li:last-child{border-bottom:0 !important}
+/* spacing: pictures, videos and text never touch (Hen 13.12.26) */
+.wrap>*+*{margin-top:28px !important}
+.wrap>.kicker+h2,.wrap>.ico+h2,.wrap>.ico+.kicker{margin-top:6px !important}
+h2{margin-bottom:24px !important}.truth{margin-bottom:26px !important}
+.grid{gap:24px !important}
+.grid.proofs{column-gap:24px !important}
+.grid.proofs .shot,.carousel .shot{margin-bottom:24px !important}
+.proofs.snap{gap:24px !important}
+.cap{margin-top:10px !important;margin-bottom:26px !important}
+.methsub{margin-top:22px !important;margin-bottom:22px !important}
+.vwrap,.pvwrap{margin-top:24px !important;margin-bottom:24px !important}
+.heroImg{margin-top:20px !important;margin-bottom:20px !important}
+.portrait{margin-top:24px !important}
+.vid{margin-bottom:24px !important}
+.th2{margin-bottom:22px !important}
+a.btn{margin-top:24px}
+/* big photo: half width on the left, screenshots on the right */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:34px}
+.duo>figure{margin:0 !important;max-width:none}
+.duo>.grid.proofs{column-count:2 !important;margin:0 !important}
+.duo>.grid.proofs.snap{display:block !important}
+.duo>.grid.proofs .shot{margin:0 0 24px !important}
+@media(max-width:760px){.duo{grid-template-columns:1fr;gap:26px}.duo>figure{order:-1}.duo>.grid.proofs{column-count:1 !important}}
+.hero .heroImg,.heroGrid .heroImg,.hero.band .heroImg{margin:22px 0 !important}
+p:has(+figure),p:has(+.grid),p:has(+img){margin-bottom:24px !important}
+figure+p,img+p,.grid+p,.vbox+p:not(.cap){margin-top:24px !important}
+.vrow,.vids,.vids2,.vids5{gap:28px !important}
+@media(max-width:760px){.proofs.snap .shot{margin-bottom:0 !important}}
+.stack{display:flex;flex-direction:column;gap:24px !important}.stack>*{margin:0 !important}
+.payrow{margin-top:24px !important}.micro{margin-top:14px !important}
+
+/* no text touching a picture */
+figure.shot,p+figure.shot,p+figure,p+img{margin-top:24px!important}
+.grid figure.shot,.duo figure.shot{margin-top:0!important}
+video+p.cap,.wrap .vbox+p.cap{margin-top:18px!important}
 </style></head><body><section class="band pink"><div class="wrap"><div class="center"><p class="micro">בסוף השבוע המחיר יעלה וההזדמנות לא תחזור</p></div></div></section>
 <section class="band white"><div class="wrap"></div></section>
 <section class="band white fineband"><div class="wrap"><p class="fine">*בכפוף לתקנון</p></div></section><script>
