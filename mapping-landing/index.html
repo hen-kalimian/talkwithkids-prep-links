@@ -190,8 +190,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:20px 12px}
    <li data-k="t4b3448e29f">שמירה של מיפויים קודמים, להמשך ולהשוואה</li>
    <li data-k="t1589f95302">גישה ללא הגבלת זמן</li>
   </ul>
-  <button type="button" class="btn" id="buy" data-k="t3885d46eb0">אני רוכשת עכשיו</button>
-  <p class="buynote" id="buynote" hidden>זו טיוטה: כפתור הרכישה יחובר לתשלום אחרי האישור.</p>
+  <a class="btn" id="buy" href="https://www.talkwithkids.co.il/product-page/%D7%9E%D7%99%D7%A4%D7%95%D7%99-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99-%D7%9C%D7%A0%D7%A9%D7%95%D7%AA-%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%95%D7%98%D7%99%D7%A4%D7%95%D7%9C" target="_top" data-k="t3885d46eb0">אני רוכשת עכשיו</a>
  </div>
 </div></section>
 
@@ -221,7 +220,7 @@ function open(){a.classList.remove('shake');ch.src='img/chest-open.png';a.classL
 function party(){var c=['#EF406E','#FBC5D6','#9fe3c8','#9ad7f5','#ffd966','#c9a7f0'],h='';for(var n=0;n<70;n++)h+='<i style="left:'+Math.random()*100+'%;background:'+c[n%6]+';animation-delay:'+(Math.random()*1.4).toFixed(2)+'s;animation-duration:'+(1.8+Math.random()*1.6).toFixed(2)+'s"></i>';cf.innerHTML=h}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){[].forEach.call(box,function(b,n){b.textContent=code[n];b.className='on'});ch.src='img/chest-open.png';a.classList.add('open');return}
 reset()})();
-var b=document.getElementById('buy');b.onclick=function(){document.getElementById('buynote').hidden=false};
+
 var s=document.querySelector('.sticky'),seen=new Set();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?seen.add(e.target):seen.delete(e.target)});upd()});
 function upd(){s.classList.toggle('off',seen.size>0||scrollY<500)}
