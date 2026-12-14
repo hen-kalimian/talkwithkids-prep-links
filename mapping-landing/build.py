@@ -25,7 +25,7 @@ def ico(n):
     return f'<img class="ico" src="img/{n}.png" alt="">'
 
 def cta(t='אני רוצה את כלי המיפוי'):
-    return f'<a class="btn" href="#offer">{t}</a>'
+    return f'<a class="btn" href="https://www.talkwithkids.co.il/product-page/%D7%9E%D7%99%D7%A4%D7%95%D7%99-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99-%D7%9C%D7%A0%D7%A9%D7%95%D7%AA-%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%95%D7%98%D7%99%D7%A4%D7%95%D7%9C" target="_top">{t}</a>'
 
 def vault():
     keys = ''.join(f'<i class="k" data-d="{n}">{n}</i>' for n in [1, 2, 3, 4, 5, 6, 7, 8, 9])
@@ -194,7 +194,7 @@ body = f'''
  {cta()}
 </div></section>
 <footer>כל הזכויות שמורות לחן קלימיאן | לדבר עם ילדים</footer>
-<a class="sticky" href="#offer">אני רוצה את כלי המיפוי</a>
+<a class="sticky" href="https://www.talkwithkids.co.il/product-page/%D7%9E%D7%99%D7%A4%D7%95%D7%99-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99-%D7%9C%D7%A0%D7%A9%D7%95%D7%AA-%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%95%D7%98%D7%99%D7%A4%D7%95%D7%9C" target="_top">אני רוצה את כלי המיפוי</a>
 '''
 
 CSS = '''
