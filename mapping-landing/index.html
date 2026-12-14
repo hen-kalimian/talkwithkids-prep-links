@@ -26,7 +26,7 @@ p{margin:0 0 12px}.wrap{max-width:1080px;margin:0 auto;padding:0 18px}.narrow{ma
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.trio em{font-style:normal;display:block}.trio span{background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px;text-align:center;font-weight:800;color:var(--deep)}
 .heroPhoto{max-width:420px;width:100%;margin:0 auto}
 .offer{max-width:600px;margin:0 auto;border-width:3px;background:linear-gradient(180deg,#fff,#FEF6F5)}
-.advone{margin-top:22px}.advpair{margin-top:22px;grid-template-columns:1.5fr 1fr}.advpair .shot img{max-height:420px;width:auto;max-width:100%;margin:0 auto}
+.product{display:block;width:100%;height:auto;border-radius:18px;margin:0 0 16px}.get{margin-top:14px}.advone{margin-top:22px}.advpair{margin-top:22px;grid-template-columns:1.5fr 1fr}.advpair .shot img{max-height:420px;width:auto;max-width:100%;margin:0 auto}
 @media(max-width:700px){.advpair{grid-template-columns:1fr}}
 .was{font:700 22px Rubik,Arial,sans-serif;color:var(--soft);margin:8px 0 0}.was s{text-decoration-thickness:2px;text-decoration-color:var(--f)}
 .price{font:800 30px Rubik,Arial;color:var(--deep);margin:0;line-height:1.2}.price b{font-size:64px}
@@ -173,7 +173,12 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:20px 12px}
 
 <section class="band white" id="offer"><div class="wrap">
  <div class="card offer center">
-  <img class="ico" src="img/folder.png" alt=""><h2 data-k="t72b41c1823">מה את מקבלת</h2>
+  <img class="product" src="img/product.jpg" alt="כלי המיפוי הדיגיטלי לפני כיתה א'" width="1200" height="1200">
+  <h2 class="pname" data-k="t56bb6e25af">מיפוי דיגיטלי לפני כיתה א'</h2>
+  <span class="deadline" data-k="t866a6105f9">מחיר השקה עד חנוכה</span>
+  <p class="was" data-k="tb441d950c2">במקום <s>279 ₪</s></p>
+  <p class="price" data-k="tfeef6272b8"><b>39</b> ₪</p>
+  <h3 class="get" data-k="t72b41c1823">מה את מקבלת</h3>
   <ul class="ticks">
    <li data-k="tb692d7966d">מיפוי מודרך מגן חובה ועד אמצע כיתה א'</li>
    <li data-k="t252445a87f">בונוס: מיפוי מסוף כיתה א' ועד כיתה ג'</li>
@@ -185,9 +190,6 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:20px 12px}
    <li data-k="t4b3448e29f">שמירה של מיפויים קודמים, להמשך ולהשוואה</li>
    <li data-k="t1589f95302">גישה ללא הגבלת זמן</li>
   </ul>
-  <span class="deadline" data-k="t866a6105f9">מחיר השקה עד חנוכה</span>
-  <p class="was" data-k="tb441d950c2">במקום <s>279 ₪</s></p>
-  <p class="price" data-k="tfeef6272b8"><b>39</b> ₪</p>
   <button type="button" class="btn" id="buy" data-k="t3885d46eb0">אני רוכשת עכשיו</button>
   <p class="buynote" id="buynote" hidden>זו טיוטה: כפתור הרכישה יחובר לתשלום אחרי האישור.</p>
  </div>

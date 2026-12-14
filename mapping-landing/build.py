@@ -161,7 +161,12 @@ body = f'''
 
 <section class="band white" id="offer"><div class="wrap">
  <div class="card offer center">
-  {ico('folder')}<h2>מה את מקבלת</h2>
+  <img class="product" src="img/product.jpg" alt="כלי המיפוי הדיגיטלי לפני כיתה א'" width="1200" height="1200">
+  <h2 class="pname">מיפוי דיגיטלי לפני כיתה א'</h2>
+  <span class="deadline">{LAUNCH}</span>
+  <p class="was">במקום <s>279 ₪</s></p>
+  <p class="price"><b>39</b> ₪</p>
+  <h3 class="get">מה את מקבלת</h3>
   <ul class="ticks">
    <li>מיפוי מודרך מגן חובה ועד אמצע כיתה א'</li>
    <li>בונוס: מיפוי מסוף כיתה א' ועד כיתה ג'</li>
@@ -173,9 +178,6 @@ body = f'''
    <li>שמירה של מיפויים קודמים, להמשך ולהשוואה</li>
    <li>גישה ללא הגבלת זמן</li>
   </ul>
-  <span class="deadline">{LAUNCH}</span>
-  <p class="was">במקום <s>279 ₪</s></p>
-  <p class="price"><b>39</b> ₪</p>
   <button type="button" class="btn" id="buy">אני רוכשת עכשיו</button>
   <p class="buynote" id="buynote" hidden>זו טיוטה: כפתור הרכישה יחובר לתשלום אחרי האישור.</p>
  </div>
@@ -224,7 +226,7 @@ p{margin:0 0 12px}.wrap{max-width:1080px;margin:0 auto;padding:0 18px}.narrow{ma
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.trio em{font-style:normal;display:block}.trio span{background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px;text-align:center;font-weight:800;color:var(--deep)}
 .heroPhoto{max-width:420px;width:100%;margin:0 auto}
 .offer{max-width:600px;margin:0 auto;border-width:3px;background:linear-gradient(180deg,#fff,#FEF6F5)}
-.advone{margin-top:22px}.advpair{margin-top:22px;grid-template-columns:1.5fr 1fr}.advpair .shot img{max-height:420px;width:auto;max-width:100%;margin:0 auto}
+.product{display:block;width:100%;height:auto;border-radius:18px;margin:0 0 16px}.get{margin-top:14px}.advone{margin-top:22px}.advpair{margin-top:22px;grid-template-columns:1.5fr 1fr}.advpair .shot img{max-height:420px;width:auto;max-width:100%;margin:0 auto}
 @media(max-width:700px){.advpair{grid-template-columns:1fr}}
 .was{font:700 22px Rubik,Arial,sans-serif;color:var(--soft);margin:8px 0 0}.was s{text-decoration-thickness:2px;text-decoration-color:var(--f)}
 .price{font:800 30px Rubik,Arial;color:var(--deep);margin:0;line-height:1.2}.price b{font-size:64px}
