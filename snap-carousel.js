@@ -20,7 +20,7 @@
     var b = document.createElement('button');
     b.type = 'button'; b.setAttribute('aria-label', dir > 0 ? 'הבא' : 'הקודם');
     b.textContent = dir > 0 ? '‹' : '›';
-    b.style.cssText = 'position:absolute;z-index:5;width:36px;height:36px;border-radius:50%;border:2px solid #fff;background:rgba(239,64,110,.92);color:#fff;font:700 24px/30px Rubik,Arial,sans-serif;padding:0 0 3px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);display:none;' + (dir > 0 ? 'left:4px;' : 'right:4px;');
+    b.style.cssText = 'position:absolute;z-index:5;width:36px;height:36px;border-radius:50%;border:2px solid #fff;background:rgba(239,64,110,.92);color:#fff;font:700 24px/30px Rubik,Arial,sans-serif;padding:0 0 3px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);display:none;direction:ltr;unicode-bidi:isolate;' + (dir > 0 ? 'left:4px;' : 'right:4px;');
     return b;
   }
   function setup(c) {
@@ -34,18 +34,24 @@
       if (!on) stop();
     }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    var resume = null;
     function start() { if (timer || user || !isCar(c)) return; timer = setInterval(function () { go(c, cur(c) + 1); }, INTERVAL); }
-    function touched() { user = true; stop(); }
+    // user took over: pause, and resume by itself after 9 seconds without interaction
+    function touched() { user = true; stop(); if (resume) clearTimeout(resume); resume = setTimeout(function () { user = false; var r = c.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight * 2) start(); }, 9000); }
     nx.addEventListener('click', function () { touched(); go(c, cur(c) + 1); });
     pv.addEventListener('click', function () { touched(); go(c, cur(c) - 1); });
-    ['touchstart', 'pointerdown', 'wheel', 'mousedown'].forEach(function (e) { c.addEventListener(e, touched, { passive: true }); });
+    // only a horizontal swipe counts as taking over (a vertical page scroll over the carousel does not)
+    var sx = 0, sy = 0;
+    c.addEventListener('touchstart', function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; }, { passive: true });
+    c.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (Math.abs(t.clientX - sx) > Math.abs(t.clientY - sy) + 6) touched(); }, { passive: true });
+    ['wheel', 'mousedown'].forEach(function (e) { c.addEventListener(e, function (ev) { if (e === 'wheel' && Math.abs(ev.deltaX) <= Math.abs(ev.deltaY)) return; touched(); }, { passive: true }); });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (es) {
         es.forEach(function (en) {
-          if (en.intersectionRatio >= 0.5) { place(); start(); }
+          if (en.intersectionRatio >= 0.25) { place(); start(); }
           else { stop(); if (en.intersectionRatio === 0) user = false; }
         });
-      }, { threshold: [0, 0.5] }).observe(c);
+      }, { threshold: [0, 0.25] }).observe(c);
     }
     place(); window.addEventListener('resize', place); window.addEventListener('load', place);
   }
