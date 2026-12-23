@@ -226,4 +226,32 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersec
 function upd(){s.classList.toggle('off',seen.size>0||scrollY<500)}
 addEventListener('scroll',upd,{passive:true});upd();
 document.querySelectorAll('.btn,#offer').forEach(function(e){io.observe(e)});
-</script></body></html>
+</script><div id="pb" hidden style="position:fixed;inset:0;z-index:99999;background:rgba(60,30,45,.45);display:none;align-items:center;justify-content:center;padding:14px">
+<form id="pbf" style="background:#fff;border-radius:22px;max-width:380px;width:100%;padding:26px 22px;box-shadow:0 10px 40px rgba(0,0,0,.2);text-align:center;direction:rtl;font-family:inherit">
+<h3 style="margin:0 0 6px;font-size:22px;color:#B8236B">עוד רגע ואת בתשלום</h3>
+<p style="margin:0 0 16px;font-size:15px;color:#444">השאירי פרטים והמשיכי לדף הרכישה</p>
+<input name="n" placeholder="שם" required autocomplete="name" style="width:100%;box-sizing:border-box;margin:0 0 10px;padding:13px;border:1.5px solid #FBC5D6;border-radius:12px;font-size:16px;font-family:inherit;direction:rtl">
+<input name="p" type="tel" placeholder="טלפון" required autocomplete="tel" style="width:100%;box-sizing:border-box;margin:0 0 10px;padding:13px;border:1.5px solid #FBC5D6;border-radius:12px;font-size:16px;font-family:inherit;direction:rtl">
+<input name="e" type="email" placeholder="מייל" required autocomplete="email" style="width:100%;box-sizing:border-box;margin:0 0 14px;padding:13px;border:1.5px solid #FBC5D6;border-radius:12px;font-size:16px;font-family:inherit;direction:rtl">
+<button type="submit" style="width:100%;padding:14px;border:0;border-radius:14px;background:#EF406E;color:#fff;font-size:18px;font-weight:800;font-family:inherit;cursor:pointer">המשך לרכישה</button>
+<button type="button" id="pbx" style="margin-top:10px;background:none;border:0;color:#888;font-size:14px;cursor:pointer;font-family:inherit">סגירה</button>
+</form></div>
+<script>
+(function(){
+var HOOK='https://services.leadconnectorhq.com/hooks/Qt9lEQiyh8wgVPJM4d6Q/webhook-trigger/kTof3cUEZRcMHRNJM7iS';
+var box=document.getElementById('pb'),f=document.getElementById('pbf'),dest='';
+function go(){var a=document.createElement('a');a.href=dest;a.target='_top';document.body.appendChild(a);a.click()}
+document.querySelectorAll('a[href*="product-page"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();dest=a.href;
+ try{var s=JSON.parse(localStorage.getItem('pbv')||'{}');f.n.value=s.n||'';f.p.value=s.p||'';f.e.value=s.e||''}catch(x){}
+ box.hidden=false;box.style.display='flex';f.n.focus()})});
+document.getElementById('pbx').onclick=function(){box.hidden=true;box.style.display='none'};
+f.addEventListener('submit',function(e){e.preventDefault();
+ var d={n:f.n.value.trim(),p:f.p.value.trim(),e:f.e.value.trim()};
+ try{localStorage.setItem('pbv',JSON.stringify(d))}catch(x){}
+ var b=new URLSearchParams({NAME:d.n,PHONE:d.p,EMAIL:d.e,FORM:'טופס לפני רכישה מיפוי דיגיטלי'});
+ var done=false;function once(){if(!done){done=true;go()}}
+ try{fetch(HOOK,{method:'POST',mode:'no-cors',keepalive:true,body:b}).then(once,once)}catch(x){once()}
+ setTimeout(once,2500)});
+})();
+</script>
+</body></html>
