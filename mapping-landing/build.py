@@ -306,9 +306,9 @@ json.dump(ORIG, open('orig.json', 'w', encoding='utf-8'), ensure_ascii=False, in
 RETIRED = {'t6e530d13c4', 't529cbbc684'}  # הכותרת הארוכה פוצלה לפי בקשת חן לכותרת ולכותרת משנה
 lost = [k for k in OV if k not in ORIG and k not in RETIRED]
 if lost: print('WARNING: edits without a matching text:', lost)
-html = ('<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+html = ('<!doctype html><html lang="he" dir="rtl"><head><script>if(self!==top)document.documentElement.style.overflow="hidden"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<meta name="robots" content="noindex,nofollow"><title>כלי מיפוי למוכנות לכיתה א\' | חן קלימיאן</title>'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">'
-        f'<style>{CSS}</style></head><body>{body}<script>{JS}</script></body></html>')
+        f'<style>{CSS}</style></head><body>{body}<script>{JS}</script>' + open('prebuy.html', encoding='utf-8').read() + '</body></html>')  # prebuy.html = טופס הפרטים לפני הרכישה
 open('index.html', 'w', encoding='utf-8').write(html)
 print('ok', len(html))
