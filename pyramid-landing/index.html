@@ -3,7 +3,7 @@
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font-family:"Open Sans",Arial,sans-serif;font-size:18px;line-height:1.7;overflow-x:hidden}
 h1,h2,h3{font-family:Rubik,Arial,sans-serif;line-height:1.28;margin:0 0 10px;font-weight:800}
-h1{font-size:clamp(28px,3.6vw,38px);text-wrap:balance}h2{font-size:clamp(23px,3.2vw,32px);text-align:center}h3{font-size:19px;margin:0 0 4px;color:var(--deep)}
+h1{font-size:clamp(28px,3.6vw,38px);text-wrap:balance}h2{font-size:clamp(23px,3.2vw,32px);text-align:center;text-wrap:balance}h3{font-size:19px;margin:0 0 4px;color:var(--deep)}
 p{margin:0 0 10px}.wrap{max-width:980px;margin:0 auto;padding:0 18px}.center{text-align:center}
 .band{padding:34px 0}.pink{background:linear-gradient(180deg,#FEF6F5,#FDE8EC)}.mint{background:var(--mint)}
 .hero{padding-top:14px;background:linear-gradient(180deg,#fff,#FEF0F2)}.logo{display:block;height:68px;width:auto;margin:0 auto 14px}
@@ -14,7 +14,9 @@ p{margin:0 0 10px}.wrap{max-width:980px;margin:0 auto;padding:0 18px}.center{tex
 .was{font:700 22px Rubik,Arial,sans-serif;color:var(--soft);margin:8px 0 0;text-align:center}.price{font:800 30px Rubik,Arial,sans-serif;color:var(--deep);margin:8px 0 0;text-align:center}.price b{font-size:52px}
 .btn{display:block;width:fit-content;max-width:100%;margin:12px auto 0;background:linear-gradient(135deg,var(--f),var(--f2));color:#fff;text-decoration:none;text-align:center;font:800 20px Rubik,Arial,sans-serif;padding:14px 38px;border-radius:16px;box-shadow:0 8px 22px rgba(239,64,110,.28)}
 .demo{max-width:520px;margin:12px auto 0;background:#fff;border:3px solid var(--line);border-radius:24px;padding:18px;text-align:center;font:700 clamp(24px,5vw,32px)/1.7 Rubik,Arial,sans-serif}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:14px}.shot{margin:0;min-width:0}.shot img{display:block;width:100%;height:auto;border-radius:16px;border:3px solid #fff;box-shadow:0 0 0 2px var(--line),0 8px 20px rgba(184,35,107,.12)}.shot figcaption{text-align:center;font-weight:700;font-size:16px;color:var(--soft);padding-top:8px}
+.big{display:block;font:800 clamp(38px,6vw,54px)/1.15 Rubik,Arial,sans-serif;color:var(--deep)}.fine{font-size:15px;color:var(--soft);margin:0}
+.steps{list-style:none;margin:16px auto 18px;padding:0;max-width:900px;display:grid;gap:16px}.step{background:#fff;border:2px solid var(--line);border-radius:24px;padding:18px 22px;display:grid;grid-template-columns:1fr 250px;gap:26px;align-items:center}.step.two{grid-template-columns:1fr 440px}.step>*{min-width:0}.step h3{font-size:22px;display:flex;gap:12px;align-items:center;margin-bottom:8px}.step h3 span{flex:none;width:40px;height:40px;border-radius:50%;background:var(--card);display:grid;place-items:center}
+.sp{display:flex;gap:12px}.sp img{display:block;flex:1;min-width:0;width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 2px var(--line),0 6px 16px rgba(184,35,107,.12)}.step .demo{margin:10px 0 0;max-width:none;padding:10px 14px;background:var(--pink-bg);border-width:2px;font-size:clamp(24px,3.4vw,30px);line-height:1.6}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 0;padding:0;list-style:none}.chips li{background:#fff;border:2px solid var(--line);border-radius:30px;padding:6px 16px;font-weight:700;color:var(--deep)}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px}.card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:18px 20px;min-width:0}.card p{margin:0;font-size:17px}
 .video{max-width:700px;margin:0 auto;text-align:center}
@@ -24,7 +26,7 @@ p{margin:0 0 10px}.wrap{max-width:980px;margin:0 auto;padding:0 18px}.center{tex
 .ticks{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px;text-align:right}.ticks li{position:relative;background:#FFF2F5;border-radius:14px;padding:8px 40px 8px 14px;font-weight:700}.ticks li:before{content:"\2713";position:absolute;right:14px;top:8px;color:var(--f);font-weight:800}
 .faq{max-width:700px;margin:0 auto}.faq details{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 18px;margin-bottom:10px}.faq summary{font:800 18px Rubik,Arial,sans-serif;cursor:pointer}.faq details p{margin:8px 0 0}
 footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
-@media(max-width:700px){.hg,.trio,.who{grid-template-columns:1fr}.shots{grid-template-columns:1fr 1fr}.shot:nth-child(3){order:1}.shot:nth-child(6){order:2}.who img{width:160px;margin:0 auto}.who{text-align:center}.hg{text-align:center}}
+@media(max-width:700px){.hg,.trio,.who{grid-template-columns:1fr}.step,.step.two{grid-template-columns:1fr;gap:14px;padding:16px}.step:not(.two) .sp{max-width:270px;margin:0 auto}.who img{width:160px;margin:0 auto}.who{text-align:center}.hg{text-align:center}}
 </style></head><body>
 <section class="band hero"><div class="wrap">
  <img class="logo" src="img/logo.png" alt="חן קלימיאן, לדבר עם ילדים">
@@ -32,33 +34,29 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
   <div class="center">
    <span class="badge">ערכת דפי קריאה שמגיעה עד הבית, והמשלוח כלול במחיר</span>
    <h1>קוראים שורה, מוסיפים מילה, ומצליחים לקרוא משפט שלם</h1>
-   <p class="lead">קוראים בקלות ספרונים: ערכת דפי קריאה מודפסים בגודל A5,&rlm; 34 דפים דו-צדדיים, 68 עמודים לפי סדר הניקוד, לילדים שמכירים אותיות ומתחילים לקרוא. ומקבלים גם הדרכה מוקלטת לצפייה.</p>
+   <p class="lead"><b class="big">70 עמודים</b>62 עמודי קריאה לפי סדר הניקוד, ועוד 8 עמודי פתיחה והסבר עם תומכי הזיכרון. לילדים שמכירים אותיות ומתחילים לקרוא. מקבלים גם הדרכה מוקלטת לצפייה.</p>
+   <p class="fine">מודפסים על 35 דפים דו-צדדיים בגודל A5&rlm;</p>
    <p class="was">מחיר מלא <s>297 ₪</s></p><p class="price">עכשיו במבצע <b>89</b> ₪ כולל משלוח</p>
    <a class="btn" href="https://www.talkwithkids.co.il/product-page/reading-pyramids" target="_top">לרכישת הערכה</a>
   </div>
-  <img class="cover" src="img/kit.jpg?v=4" alt="ערכת קוראים בקלות ספרונים: חבילת דפים עטופה, ומאחוריה דף מכל צבע" width="1000" height="1000">
+  <img class="cover" src="img/kit.jpg?v=5" alt="ערכת קוראים בקלות ספרונים: חבילת דפים עטופה, ומאחוריה דף מכל צבע" width="1000" height="1000">
  </div>
 </div></section>
 
-<section class="band pink"><div class="wrap center">
- <h2>איך עובדת פירמידת קריאה</h2>
- <p>בכל שורה נוספת מילה אחת. את המילים הקודמות הילד כבר קרא, ולכן הוא ניגש לשורה הארוכה בביטחון.</p>
- <div class="demo">דָּנָה<br>דָּנָה רָאֲתָה<br>דָּנָה רָאֲתָה אֶת<br>דָּנָה רָאֲתָה אֶת סַבָּא</div>
-</div></section>
-
-<section class="band"><div class="wrap">
- <h2>מה יש בערכה</h2>
- <p class="center">לכל ניקוד יש צבע משלו, והדפים ממוספרים, כך שקל לבחור דף ולהחזיר אותו למקום.</p>
- <div class="shots">
-  <figure class="shot"><img src="img/s-syll.jpg?v=2" alt="דף לדוגמה: הברות ומילים" width="560" height="794" loading="lazy"><figcaption>הברות ומילים</figcaption></figure>
-  <figure class="shot"><img src="img/s-pyr.jpg?v=3" alt="דף לדוגמה: פירמידה מאותן הברות ומילים" width="560" height="794" loading="lazy"><figcaption>פירמידה מאותן מילים</figcaption></figure>
-  <figure class="shot"><img src="img/s-text.jpg?v=2" alt="דף לדוגמה: קטע קריאה" width="560" height="794" loading="lazy"><figcaption>קטע קריאה</figcaption></figure>
-  <figure class="shot"><img src="img/s-front.jpg?v=2" alt="דף לדוגמה: בצד אחד של הדף: קטע קריאה" width="560" height="794" loading="lazy"><figcaption>בצד אחד של הדף: קטע קריאה</figcaption></figure>
-  <figure class="shot"><img src="img/s-back.jpg?v=2" alt="דף לדוגמה: ובצד השני: שאלות על הקטע" width="560" height="794" loading="lazy"><figcaption>ובצד השני: שאלות על הקטע</figcaption></figure>
-  <figure class="shot"><img src="img/s-all.jpg?v=2" alt="דף לדוגמה: סיפור עם כל סימני הניקוד" width="560" height="794" loading="lazy"><figcaption>סיפור עם כל סימני הניקוד</figcaption></figure>
- </div>
- <ul class="chips"><li>קָמָץ-פַּתַח</li><li>שְׁוָא</li><li>חִירִיק</li><li>חוֹלָם</li><li>צֵירֶה-סֶגּוֹל</li><li>שׁוּרוּק-קֻבּוּץ</li><li>ובסוף: כל הסימנים יחד</li></ul>
- <p class="center" style="margin-top:14px">לכל ניקוד יש תומך זיכרון משלו, כמו המקל של הרופא לקמץ ולפתח, ודף הסבר להורים: איך בוחרים שלב ומתקדמים בקצב של הילד.</p>
+<section class="band pink"><div class="wrap">
+ <h2>איך קוראים עם הספרונים, צעד אחרי צעד</h2>
+ <p class="center">כל סימן ניקוד נלמד באותו הסדר, ולכן הילד תמיד יודע מה מחכה לו.</p>
+ <!-- VIDEO: כאן ייכנס הסרטון של חן (vpk1) אחרי שתקליט ותאשר -->
+ <ol class="steps">
+  <li class="step"><div class="st"><h3><span>1</span>מכירים את הסימן ומתרגלים הברות</h3><p>לכל סימן ניקוד יש תומך זיכרון, כמו המקל של הרופא לקמץ ולפתח. מתחתיו מחכות ההברות לפי סדר הא-ב, שתי שורות לכל סימן.</p><div class="demo">אָ בָּ גָ דָּ</div></div><div class="sp"><img src="img/n-aid.jpg" alt="דף לדוגמה: תומך הזיכרון של קמץ ופתח, ומתחתיו ההברות לפי סדר הא-ב" width="560" height="794" loading="lazy"></div></li>
+  <li class="step"><div class="st"><h3><span>2</span>קוראים את המילה כשהיא מפורקת</h3><p>הילד קורא הברה, ועוד הברה, ואז מחבר אותן למילה שלמה. כך הוא לא צריך לנחש.</p><div class="demo">סַ + בָּא = סַבָּא</div></div><div class="sp"><img src="img/n-word.jpg" alt="דף לדוגמה: מילים מפורקות להברות, ומתחת לכל אחת המילה השלמה" width="560" height="794" loading="lazy"></div></li>
+  <li class="step"><div class="st"><h3><span>3</span>פוגשים את אותן המילים בפירמידה</h3><p>בכל שורה נוספת מילה אחת. את תחילת השורה הילד כבר קרא, ולכן הוא ניגש גם לשורה הארוכה בביטחון.</p><div class="demo">סַבָּא<br>סַבָּא מָצָא<br>סַבָּא מָצָא פָּרָה</div></div><div class="sp"><img src="img/n-pyramid.jpg" alt="דף לדוגמה: פירמידת קריאה מאותן המילים" width="560" height="794" loading="lazy"></div></li>
+  <li class="step"><div class="st"><h3><span>4</span>קוראים קטע קצר</h3><p>סיפור קטן עם איור, מהמילים ומהסימנים שהילד כבר מכיר. קוראים אותו שוב ושוב, והקריאה נעשית שוטפת יותר.</p></div><div class="sp"><img src="img/n-text.jpg" alt="דף לדוגמה: קטע קריאה קצר עם איור" width="560" height="794" loading="lazy"></div></li>
+  <li class="step two"><div class="st"><h3><span>5</span>קוראים קטע ועונים על שאלות</h3><p>בצד אחד של הדף מחכה הקטע, ובצד השני 4 שאלות של הבנת הנקרא. הילד לא זוכר את התשובה? הוא הופך את הדף ומחפש אותה בטקסט.</p></div><div class="sp"><img src="img/n-front.jpg" alt="צד אחד של הדף: קטע הקריאה" width="560" height="794" loading="lazy"><img src="img/n-back.jpg" alt="הצד השני של הדף: ארבע שאלות על הקטע" width="560" height="794" loading="lazy"></div></li>
+ </ol>
+ <p class="center">לכל ניקוד יש צבע משלו, והעמודים ממוספרים, כך שקל לבחור דף ולהחזיר אותו למקום.</p>
+ <ul class="chips"><li>קָמָץ-פַּתַח</li><li>שְׁוָא</li><li>דָּגֵשׁ, שִׁין-שִׂין</li><li>חִירִיק</li><li>חוֹלָם</li><li>צֵירֶה-סֶגּוֹל</li><li>שׁוּרוּק-קֻבּוּץ</li><li>ובסוף: כל הסימנים יחד</li></ul>
+ <p class="center" style="margin-top:14px">בעמודים האחרונים מחכים סיפורים קצרים עם כל סימני הניקוד יחד.</p>
 </div></section>
 
 <section class="band mint"><div class="wrap">
@@ -73,7 +71,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
 
 <section class="band"><div class="wrap">
  <div class="video">
-  <h2>ומקבלים גם הדרכה מוקלטת לצפייה</h2>
+  <h2>מקבלים גם הדרכה מוקלטת לצפייה</h2>
   <p>בתוך הערכה מחכה קוד לסריקה. סורקים ומקבלים הסבר שלי: איך בוחרים שלב, איך משתמשים בתומכי הזיכרון ואיך קוראים יחד עם הילד.</p>
  </div>
  <figure class="quote"><blockquote>"הבן שלי סיים את השיעור על המקל של הרופא ועכשיו קורא בכיף את לוח קריאה מספר 2... ביקש בעצמו לשלוח לחן סרטון... הוא גאה בעצמו."</blockquote><figcaption>מתוך הודעה של Amit, מתוכנית ההכנה לכיתה א' שלי</figcaption></figure>
@@ -89,7 +87,8 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
 <section class="band" id="offer"><div class="wrap">
  <div class="card offer">
   <h2>קוראים בקלות ספרונים</h2>
-  <ul class="ticks"><li>ערכת דפי קריאה מודפסים בגודל A5:&rlm; 34 דפים דו-צדדיים, 68 עמודים</li><li>רב-שימושית: קוראים בדפים שוב ושוב</li><li>דף הסבר להורים</li><li>הדרכה מוקלטת לצפייה</li><li>משלוח עד הבית כלול במחיר</li></ul>
+  <ul class="ticks"><li>70 עמודים: 62 עמודי קריאה ו-8 עמודי פתיחה והסבר</li><li>רב-שימושית: קוראים בדפים שוב ושוב</li><li>תומך זיכרון לכל סימן ניקוד ודף הסבר להורים</li><li>הדרכה מוקלטת לצפייה</li><li>משלוח עד הבית כלול במחיר</li></ul>
+  <p class="fine">מודפס על 35 דפים דו-צדדיים בגודל A5&rlm;</p>
   <p class="was">מחיר מלא <s>297 ₪</s></p><p class="price">עכשיו במבצע <b>89</b> ₪ כולל משלוח</p>
   <a class="btn" href="https://www.talkwithkids.co.il/product-page/reading-pyramids" target="_top">לרכישת הערכה</a>
  </div>
