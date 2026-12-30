@@ -169,4 +169,5 @@ els.forEach(function(e){io.observe(e)});
 setTimeout(function(){if(!fired)els.forEach(function(e){e.classList.add('in')})},2500);
 }catch(e){}})();
 </script>
+<script id="autoh">/* 30.12.26: מודיע לאתר את הגובה המלא, כדי שלא תהיה גלילה פנימית */(function(){if(window.top===window)return;var l=0;function f(){var h=Math.ceil(document.body.getBoundingClientRect().height)+3;if(h>300&&Math.abs(h-l)>2){l=h;parent.postMessage({wgHubH:h},"*")}}addEventListener("load",function(){setTimeout(f,800);setInterval(function(){l=0;f()},4000)})})()</script>
 </body></html>
