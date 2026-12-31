@@ -3,7 +3,7 @@
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font-family:"Open Sans",Arial,sans-serif;font-size:18px;line-height:1.7;overflow-x:hidden}
 h1,h2,h3{font-family:Rubik,Arial,sans-serif;line-height:1.28;margin:0 0 10px;font-weight:800}
-h1{font-size:clamp(28px,3.6vw,38px);text-wrap:balance}h2{font-size:clamp(23px,3.2vw,32px);text-align:center;text-wrap:balance}h3{font-size:19px;margin:0 0 4px;color:var(--deep)}
+h1{font-size:clamp(32px,4.4vw,46px);color:var(--deep);text-wrap:balance}h2{font-size:clamp(23px,3.2vw,32px);text-align:center;text-wrap:balance}h3{font-size:19px;margin:0 0 4px;color:var(--deep)}
 p{margin:0 0 10px}.wrap{max-width:980px;margin:0 auto;padding:0 18px}.center{text-align:center}
 .band{padding:34px 0}.pink{background:linear-gradient(180deg,#FEF6F5,#FDE8EC)}.mint{background:var(--mint)}
 .hero{padding-top:14px;background:linear-gradient(180deg,#fff,#FEF0F2)}.logo{display:block;height:68px;width:auto;margin:0 auto 14px}
@@ -21,12 +21,15 @@ p{margin:0 0 10px}.wrap{max-width:980px;margin:0 auto;padding:0 18px}.center{tex
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px}.card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:18px 20px;min-width:0}.card p{margin:0;font-size:17px}
 .video{max-width:700px;margin:0 auto;text-align:center}
 .quote{max-width:700px;margin:12px auto 0;text-align:center}.quote blockquote{margin:0 0 6px;font-weight:700;font-size:20px}.quote figcaption{color:var(--deep);font-size:16px}
-.who{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;max-width:760px;margin:0 auto}.who img{width:100%;height:auto;border-radius:50%;border:4px solid #fff;box-shadow:0 0 0 3px var(--line)}
+.sub{font:700 clamp(19px,2.4vw,24px)/1.4 Rubik,Arial,sans-serif;margin:0 0 12px;text-wrap:balance}
+.who{display:grid;grid-template-columns:360px 1fr;gap:34px;align-items:center;max-width:920px;margin:0 auto}.who>*{min-width:0}.who h2{text-align:inherit}.who img{display:block;width:100%;height:auto;border-radius:22px;border:4px solid #fff;box-shadow:0 0 0 3px var(--line),0 12px 28px rgba(184,35,107,.18)}
+.nums{list-style:none;margin:16px 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.nums li{background:#fff;border:2px solid var(--line);border-radius:18px;padding:12px 6px;text-align:center;font-size:15px;line-height:1.35;font-weight:600;min-width:0}.nums b{display:block;font:800 clamp(21px,3vw,28px)/1.3 Rubik,Arial,sans-serif;color:var(--deep);direction:ltr}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin:0}.soc a{background:var(--card);border:2px solid var(--line);border-radius:30px;padding:8px 18px;font-weight:700;color:var(--deep);text-decoration:none}
 .offer{max-width:600px;margin:0 auto;text-align:center;border-width:3px;background:linear-gradient(180deg,#fff,#FEF6F5)}
 .ticks{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px;text-align:right}.ticks li{position:relative;background:#FFF2F5;border-radius:14px;padding:8px 40px 8px 14px;font-weight:700}.ticks li:before{content:"\2713";position:absolute;right:14px;top:8px;color:var(--f);font-weight:800}
 .faq{max-width:700px;margin:0 auto}.faq details{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 18px;margin-bottom:10px}.faq summary{font:800 18px Rubik,Arial,sans-serif;cursor:pointer}.faq details p{margin:8px 0 0}
 footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
-@media(max-width:700px){.hg,.trio,.who{grid-template-columns:1fr}.step,.step.two{grid-template-columns:1fr;gap:14px;padding:16px}.step:not(.two) .sp{max-width:270px;margin:0 auto}.who img{width:160px;margin:0 auto}.who{text-align:center}.hg{text-align:center}}
+@media(max-width:700px){.hg,.trio,.who{grid-template-columns:1fr}.step,.step.two{grid-template-columns:1fr;gap:14px;padding:16px}.step:not(.two) .sp{max-width:270px;margin:0 auto}.who{text-align:center;gap:20px}.who img{max-width:320px;margin:0 auto}.soc{justify-content:center}.hg{text-align:center}}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:14px}.duo figure{margin:0;min-width:0;text-align:center}.duo img{display:block;width:100%;height:auto;border-radius:18px;border:4px solid #fff;box-shadow:0 0 0 3px var(--line),0 12px 28px rgba(184,35,107,.18)}.duo figcaption{margin-top:12px;font-weight:700}@media(max-width:700px){.duo{grid-template-columns:1fr}}
 </style></head><body>
 <section class="band hero"><div class="wrap">
@@ -34,7 +37,8 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
  <div class="hg">
   <div class="center">
    <span class="badge">ערכת דפי קריאה שמגיעה עד הבית, והמשלוח כלול במחיר</span>
-   <h1>קוראים שורה, מוסיפים מילה, ומצליחים לקרוא משפט שלם</h1>
+   <h1>ערכת הקריאה הראשונה שלי</h1>
+   <p class="sub">בשיטת "קוראים בקלות": הילד קורא שורה, מוסיף מילה, ומצליח לקרוא משפט שלם</p>
    <p class="lead"><b class="big">100 עמודים</b>91 עמודי קריאה ותרגול לפי סדר הניקוד, ועוד 9 עמודי פתיחה והסבר עם תומכי הזיכרון. בפנים מחכים 28 סיפורים וקטעי קריאה, ול-18 מהם יש שאלות הבנה בצד השני של הדף. לילדים שמכירים אותיות ומתחילים לקרוא. מקבלים גם הדרכה מוקלטת לצפייה.</p>
    <p class="fine">מודפסים על 50 דפים דו-צדדיים בגודל A5&rlm;</p>
    <p class="was">מחיר מלא <s>297 ₪</s></p><p class="price">עכשיו במבצע <b>89</b> ₪ כולל משלוח</p>
@@ -47,8 +51,18 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
 <section class="band"><div class="wrap">
  <h2>מה מגיע אליכם הביתה?</h2>
  <div class="duo">
-  <figure><img src="img/kit-envelope.jpg?v=1" alt="ערכת הקריאה הראשונה שלי: 50 דפים במעטפה שקופה עם לחצן" width="1000" height="1000" loading="lazy"><figcaption>50 דפים דו-צדדיים, במעטפה שקופה עם לחצן</figcaption></figure>
+  <figure><img src="img/kit-envelope.jpg?v=2" alt="ערכת הקריאה הראשונה שלי: 100 עמודי קריאה במעטפה שקופה עם לחצן, 22.8 על 17.7 ס&quot;מ" width="1000" height="1000" loading="lazy"><figcaption>50 דפים דו-צדדיים, במעטפה שקופה עם לחצן</figcaption></figure>
   <figure><img src="img/kit-fan.jpg?v=1" alt="הדפים שבתוך הערכה: צבע לכל סימן ניקוד, תומך זיכרון, פירמידה, קטע קריאה ושאלות" width="1000" height="1000" loading="lazy"><figcaption>בפנים מחכים תומכי זיכרון, פירמידות, סיפורים ושאלות, וצבע לכל סימן ניקוד</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="band mint"><div class="wrap">
+ <div class="who">
+  <img src="img/hen-hello.jpg?v=1" alt="חן קלימיאן מחזיקה קלפי אותיות" width="1000" height="1095" loading="lazy">
+  <div><h2>נעים להכיר, אני חן קלימיאן</h2>
+   <p>קלינאית תקשורת ומדריכת הורים, ואמא לארבעה בנים. אני עובדת עם ילדים מאז 2014, ושניים מהבנים שלי התקשו לזכור את האותיות, אז אני מכירה את זה גם מהצד של האמא. בניתי את ערכת הקריאה הראשונה שלי כדי שתוכלו לשבת עם הילד בבית, כמה דקות ביום, ולראות אותו מצליח.</p>
+   <ul class="nums"><li><b>28,000+</b>ילדים למדו בשיטה</li><li><b>12</b>שנות ניסיון</li><li><b>70,000</b>עוקבים בערך ברשתות</li></ul>
+   <p class="soc"><a href="https://www.instagram.com/hen.kalimian.kids" target="_blank" rel="noopener">אינסטגרם</a><a href="https://www.facebook.com/talk.with.kids/" target="_blank" rel="noopener">פייסבוק</a><a href="https://www.tiktok.com/@hen.kalimian.kids" target="_blank" rel="noopener">טיקטוק</a><a href="https://www.youtube.com/@hen.talkwithkids" target="_blank" rel="noopener">יוטיוב</a></p></div>
  </div>
 </div></section>
 
@@ -86,13 +100,6 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
  <figure class="quote"><blockquote>"הבן שלי סיים את השיעור על המקל של הרופא ועכשיו קורא בכיף את לוח קריאה מספר 2... ביקש בעצמו לשלוח לחן סרטון... הוא גאה בעצמו."</blockquote><figcaption>מתוך הודעה של Amit, מתוכנית ההכנה לכיתה א' שלי</figcaption></figure>
 </div></section>
 
-<section class="band pink"><div class="wrap">
- <div class="who">
-  <img src="img/hen.jpg" alt="חן קלימיאן" loading="lazy">
-  <div><h2 style="text-align:inherit">נעים להכיר, אני חן</h2><p>קלינאית תקשורת ומדריכת הורים. בניתי את הערכה כדי שתוכלו לשבת עם הילד בבית, כמה דקות ביום, ולראות אותו מצליח.</p></div>
- </div>
-</div></section>
-
 <section class="band" id="offer"><div class="wrap">
  <div class="card offer">
   <h2>ערכת הקריאה הראשונה שלי</h2>
@@ -107,7 +114,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:18px 12px}
 <section class="band pink"><div class="wrap">
  <h2>שאלות נפוצות</h2>
  <div class="faq">
-  <details><summary>לאיזה ילד הערכה מתאימה?</summary><p>לילדים שמכירים אותיות ומתחילים לקרוא. מתחילים מקמץ-פתח ומתקדמים בקצב של הילד.</p></details>
+  <details><summary>לאיזה ילד הערכה מתאימה?</summary><p>לילדים שמכירים אותיות ומתחילים לקרוא, גם אם הם עוד לא יודעים מה זה קמץ ומה זה פתח. מתחילים מקמץ-פתח ומתקדמים בקצב של הילד.</p></details>
   <details><summary>איך הערכה מגיעה אליי?</summary><p>הערכה המודפסת נשלחת עד הבית תוך 2-7 ימי עסקים, והמשלוח כלול במחיר.</p></details>
   <details><summary>צריך לדעת ללמד קריאה?</summary><p>לא. דף ההסבר וההדרכה המוקלטת מסבירים איך לקרוא יחד.</p></details>
  </div>
