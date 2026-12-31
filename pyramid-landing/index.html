@@ -126,7 +126,7 @@ document.getElementById('pbx').onclick=function(){box.hidden=true;box.style.disp
 f.addEventListener('submit',function(e){e.preventDefault();
  var d={n:f.n.value.trim(),p:f.p.value.trim(),e:f.e.value.trim()};
  try{localStorage.setItem('pbv',JSON.stringify(d))}catch(x){}
- var b=new URLSearchParams({NAME:d.n,PHONE:d.p,EMAIL:d.e,FORM:'טופס לפני רכישה חוברת פירמידות'});
+ var b=new URLSearchParams({NAME:d.n,PHONE:d.p,EMAIL:d.e,FORM:'טופס לפני רכישה ערכת הקריאה הראשונה שלי'});
  var done=false;function once(){if(!done){done=true;go()}}
  try{fetch(HOOK,{method:'POST',mode:'no-cors',keepalive:true,body:b}).then(once,once)}catch(x){once()}
  setTimeout(once,2500)});
