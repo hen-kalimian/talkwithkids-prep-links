@@ -40,6 +40,14 @@ ul{list-style:none}
 .poster{position:absolute;inset:0;width:100%;height:100%;padding:0;display:block}.poster img{width:100%;height:100%;object-fit:cover;display:block}
 .poster .go{position:absolute;left:9%;top:50%;transform:translateY(-50%);width:clamp(60px,10vw,96px);aspect-ratio:1;border-radius:50%;background:var(--f);display:grid;place-items:center;box-shadow:0 0 0 9px rgba(239,64,110,.2),0 12px 26px rgba(184,35,107,.3);transition:transform .2s}
 .poster:hover .go{transform:translateY(-50%) scale(1.06)}.go svg{width:42%;fill:#fff;margin-left:8%}
+.mb{display:block;height:6px;border-radius:6px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);overflow:hidden;margin-top:4px}.mb u{display:block;height:100%;border-radius:6px;background:var(--f)}
+.res{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 14px;background:var(--card);border-top:2px solid var(--line);color:var(--deep);font:700 17px Rubik,Arial,sans-serif;padding:8px 10px}
+.tl{flex:1 0 100%;direction:ltr;gap:10px!important}.tl span{font:700 15px Rubik,Arial,sans-serif;color:var(--soft);min-width:42px;text-align:center;font-variant-numeric:tabular-nums}
+#sk{--p:0%;flex:1;min-width:0;height:40px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer;touch-action:none}#sk:disabled{cursor:default}
+#sk::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--f) var(--p),var(--line) var(--p))}
+#sk::-moz-range-track{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--f) var(--p),var(--line) var(--p))}
+#sk::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-7px;border-radius:50%;background:#fff;border:5px solid var(--f);box-shadow:0 2px 6px rgba(184,35,107,.3)}
+#sk::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:5px solid var(--f)}
 .soon{background:var(--card);border-top:2px solid var(--line);color:var(--deep);text-align:center;font:700 17px Rubik,Arial,sans-serif;padding:10px}
 .end{position:absolute;inset:0;z-index:3;background:rgba(254,246,245,.97);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:12px}.end strong{font:800 clamp(20px,3.4vw,32px)/1.25 Rubik,Arial,sans-serif;color:var(--deep)}
 .ctl{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 18px;padding:10px 12px;background:#fff;border-top:2px solid var(--line)}
@@ -54,8 +62,6 @@ ul{list-style:none}
 .btn{font-weight:700;font-size:18px;border-radius:16px;padding:11px 24px;min-height:50px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
 .pri{background:linear-gradient(135deg,var(--f),#F2778F);color:#fff;box-shadow:0 8px 20px rgba(239,64,110,.26)}.sec{background:#fff;border:2px solid var(--line);color:var(--deep)}
 .tick[aria-pressed=true]{background:var(--mint);border-color:#8FD3B6;color:var(--mintd)}
-.sum{margin-top:16px;background:linear-gradient(135deg,#EEF8F3,#E9F4FC);border-radius:20px;padding:16px 20px}.sum h3{font-weight:800;font-size:20px;color:var(--deep);margin-bottom:6px}
-.sum li{position:relative;padding:4px 32px 4px 0;font-size:17px}.sum li:before{content:"\2713";position:absolute;right:4px;color:var(--mintd);font-weight:800}
 .allok{margin-bottom:16px;background:var(--mint);border-radius:20px;padding:14px 20px;text-align:center;font-weight:700;font-size:18px}
 .gf{aspect-ratio:4/3;width:100%;max-height:78vh;border-radius:20px;overflow:hidden;border:2px solid var(--line);background:#fff;position:relative}.gf iframe{width:100%;height:100%;border:0;display:block}
 .gm{margin:14px 0 0;font-size:17px;text-align:center}.consult{text-align:center}.cs{font-size:18px;max-width:620px;margin:0 auto 16px}
@@ -97,14 +103,15 @@ footer{grid-column:1/-1;text-align:center;font-size:14px;color:#7a4f5b;max-width
    <div class="vid" id="vid"><div id="frame"></div><button class="poster" id="poster"><img id="pimg" alt=""><span class="go" id="go"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></span></button>
     <div class="end" id="end" hidden><strong id="et"></strong><button class="btn pri" id="en"></button><button class="btn sec" id="er">לצפות שוב</button></div></div>
    <div class="soon" id="soon">הסרטון של הפרק יעלה לכאן בקרוב</div>
+   <div class="res" id="res" hidden><span id="rt"></span><button class="c" id="rs">להתחיל מההתחלה</button></div>
    <div class="ctl" id="ctl">
+    <div class="tl"><span id="tc">0:00</span><input type="range" id="sk" min="0" max="100" step="1" value="0" aria-label="ציר ההתקדמות בסרטון"><span id="td"></span></div>
     <div dir="ltr"><button class="c" id="bk" aria-label="10 שניות אחורה">-10</button><button class="c play" id="pp" dir="rtl">ניגון</button><button class="c" id="fw" aria-label="10 שניות קדימה">+10</button></div>
     <div id="sp"><span class="lb">מהירות</span></div>
     <div><button class="c" id="fs"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span id="fst">מסך גדול</span></button></div>
    </div>
   </div>
   <div class="nav"><button class="btn sec" id="prev">לפרק הקודם</button><button class="btn sec tick" id="tick"></button><button class="btn pri" id="next"></button></div>
-  <div class="sum"><h3>מה לקחת מהפרק</h3><ul id="sum"></ul></div>
  </section>
  <section class="panel" id="game" hidden><div class="head"><div><span class="k r">משחק להתנסות</span><h2>משחקים עם קמץ ופתח</h2><p>משחק אחד מתוך "קוראים בקלות", לשחק יחד אחרי הדפים הוורודים בערכה</p></div></div>
   <div class="gf" id="gf"></div>
@@ -121,56 +128,61 @@ footer{grid-column:1/-1;text-align:center;font-size:14px;color:#7a4f5b;max-width
 <script>
 /*VIMEO-START*/var VIMEO_PARTS={"1":"","2":"","3":"","4":"","5":"","6":"","7":"","8":""};/*VIMEO-END*/
 var CH=[
-["הסוד של הקריאה","מתי מלמדים קריאה, ומאיפה מתחילים",["אין גיל אחד נכון. אנחנו בודקים מה הילד כבר יודע","קריאה נבנית בשלבים, וכל שלב נשען על הקודם","המטרה שלנו: שהילד יצליח, בקצב שלו"]],
-["קודם כל האותיות","איך בודקים שהן מבוססות, ומה עושים כשקשה",["לפני קריאה, הילד מזהה את כל האותיות בלי רמז","הוא מתקשה? הוא צריך דרך אחרת, ולא עוד מאותו הדבר","סיפור לכל אות, משחק, ו-3 או 4 אותיות בשבוע"]],
-["מה יש בערכה ואיך עובדים","שבעה חלקים, וארבעה שלבים בכל חלק",["שבעה חלקים לפי סדר הניקוד, ובסוף כל הסימנים יחד","ארבעה שלבים בכל חלק: מכירים, מחברים, פירמידה, קטע","מתחילים מהחלק הראשון ומתקדמים לפי הסדר"]],
-["תומכי הזיכרון","ציור שמזכיר את הצורה ואת הצליל",["לכל ניקוד יש ציור שמזכיר את הצורה ואת הצליל","המקל של הרופא: בלי ידית פתח, עם ידית קמץ, ושניהם אָ","כשהילד נתקע שואלים: מה הציור?"]],
-["איך בוחרים רמה ושלב","מאיפה מתחילים, ואיך יודעים מתי להתקדם",["תמיד מתחילים מחלק 1","קוראים בנחת? ממשיכים. נתקע? חוזרים שלב אחד","כל שורה בפירמידה מוסיפה מילה, ומסיימים בהצלחה"]],
-["קריאת הד","הילד קורא אחריכם, ותמיד מצביע",["הילד קורא אחרי המבוגר, ותמיד מצביע","מתחילים מילה אחר מילה, ואז משפט, ואז טקסט","זה נראה קל, אבל מקדם מאוד דיוק ושטף"]],
-["קריאה במקהלה וקריאת צל","קוראים באותו קצב, ואחר כך הילד מצביע",["מקהלה: קוראים יחד, באותו קצב, עם אצבע מתחת למילה","צל: המבוגר קורא, והילד מצביע על ההברות","שלוש הדרכים יחד: הד, מקהלה וצל"]],
-["כל הסימנים והצעד הבא","סיפורים עם כל הסימנים, ומה הלאה",["בסוף הערכה קוראים סיפורים עם כל הסימנים יחד","הערכה רב-שימושית: קוראים בה שוב ושוב","להעמקה: הכנה לכיתה א' וההכשרה המקצועית"]]];
+["הסוד של הקריאה","מתי מלמדים קריאה, ומאיפה מתחילים"],
+["קודם כל האותיות","איך בודקים שהן מבוססות, ומה עושים כשקשה"],
+["מה יש בערכה ואיך עובדים","שבעה חלקים, וארבעה שלבים בכל חלק"],
+["תומכי הזיכרון","ציור שמזכיר את הצורה ואת הצליל"],
+["איך בוחרים רמה ושלב","מאיפה מתחילים, ואיך יודעים מתי להתקדם"],
+["קריאת הד","הילד קורא אחריכם, ותמיד מצביע"],
+["קריאה במקהלה וקריאת צל","קוראים באותו קצב, ואחר כך הילד מצביע"],
+["כל הסימנים והצעד הבא","סיפורים עם כל הסימנים, ומה הלאה"]];
 (function(){
-var $=function(i){return document.getElementById(i)},N=CH.length,KEY='kit-course-1',st={done:{},pos:{},rate:1,last:'1'};
+var $=function(i){return document.getElementById(i)},N=CH.length,KEY='kit-course-1',st={done:{},pos:{},dur:{},rate:1,last:'1'};
 try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in o)st[k]=o[k]}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
-var cur=null,player=null,tok=0,playing=false,lastSave=0,seen=0;
+var cur=null,player=null,tok=0,playing=false,lastSave=0,T=0,drag=false,flush=null,rdy=false;
 var RATES=[1,1.25,1.5,1.75,2];
 RATES.forEach(function(r){var b=document.createElement('button');b.className='c';b.dir='ltr';b.dataset.r=r;b.textContent='x'+r;b.onclick=function(){setRate(r)};$('sp').appendChild(b)});
+function mmss(s){s=Math.max(0,Math.floor(s||0));var h=Math.floor(s/3600),m=Math.floor(s/60)%60,x=('0'+s%60).slice(-2);return h?h+':'+('0'+m).slice(-2)+':'+x:m+':'+x}
+function part(i){return st.done[i]?1:st.pos[i]>5&&st.dur[i]?Math.min(.95,st.pos[i]/st.dur[i]):0}
+function line(t){var d=st.dur[cur]||0,s=$('sk');s.disabled=!d;s.max=Math.floor(d)||100;s.value=t;s.style.setProperty('--p',(d?Math.min(100,t/d*100):0)+'%');s.setAttribute('aria-valuetext',mmss(t)+' מתוך '+mmss(d));$('tc').textContent=mmss(t);$('td').textContent=d?mmss(d):''}
 function setRate(r){st.rate=r;save();drawRate();if(player)player.setPlaybackRate(r).catch(function(){})}
 function drawRate(){document.querySelectorAll('[data-r]').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.r===+st.rate)})}
 function item(id,n,t,s){var li=document.createElement('li'),b=document.createElement('button');b.className='it';b.dataset.go=id;b.innerHTML='<span class="n r">'+n+'</span><span class="x"><b>'+t+'</b><small></small></span>';b.querySelector('small').textContent=s;li.appendChild(b);return li}
 CH.forEach(function(c,i){$('list').appendChild(item(i+1,i+1,c[0],''))});
 $('extra').appendChild(item('game','★','משחק להתנסות','קמץ ופתח'));$('extra').appendChild(item('consult','?','שיחת ייעוץ','משאירים פרטים וחן חוזרת'));
-function draw(){var d=0;for(var i=1;i<=N;i++)if(st.done[i])d++;
- var p=Math.round(d/N*100);document.querySelectorAll('.bar i').forEach(function(e){e.style.width=p+'%'});
+function draw(){var d=0,w=0;for(var i=1;i<=N;i++){if(st.done[i])d++;w+=part(i)}
+ var p=d<N?Math.min(99,Math.round(w/N*100)):100;document.querySelectorAll('.bar i').forEach(function(e){e.style.width=p+'%'});
  document.querySelectorAll('.ptxt').forEach(function(e){e.textContent='צפיתם ב-'+d+' מתוך '+N+' פרקים'});$('pc').textContent=p+'%';$('allok').hidden=d<N;
  document.querySelectorAll('.it').forEach(function(b){var g=b.dataset.go,dn=!!st.done[g];b.classList.toggle('on',g===cur);b.classList.toggle('done',dn);if(g===cur)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');
-  if(+g){b.querySelector('.n').textContent=dn?'✓':g;b.querySelector('small').textContent=dn?'הושלם':!VIMEO_PARTS[g]?'בקרוב':st.pos[g]>5?'באמצע צפייה':'פרק '+g}});
+  if(+g){b.querySelector('.n').textContent=dn?'✓':g;var mid=!dn&&VIMEO_PARTS[g]&&st.pos[g]>5;b.querySelector('small').textContent=dn?'הושלם':!VIMEO_PARTS[g]?'בקרוב':mid?'עצרתם בדקה '+mmss(st.pos[g]):'פרק '+g;var m=b.querySelector('.mb');if(mid&&st.dur[g]){if(!m){m=document.createElement('span');m.className='mb';m.innerHTML='<u></u>';b.querySelector('.x').appendChild(m)}m.firstChild.style.width=part(g)*100+'%'}else if(m)m.remove()}});
  if(+cur){var t=!!st.done[cur];$('tick').textContent=t?'✓ הפרק הושלם':'לסמן שסיימתי';$('tick').setAttribute('aria-pressed',t)}}
 function mark(n,v){if(v)st.done[n]=1;else delete st.done[n];save();draw()}
-function kill(){tok++;playing=false;if(player){try{player.destroy().catch(function(){})}catch(e){}player=null}$('frame').innerHTML='';$('pp').textContent='ניגון'}
+function kill(){if(flush)flush();flush=null;tok++;playing=false;if(player){try{player.destroy().catch(function(){})}catch(e){}player=null}$('frame').innerHTML='';$('pp').textContent='ניגון'}
 function go(id,auto){id=String(id);if(!(+id>=1&&+id<=N)&&id!=='game'&&id!=='consult')id='1';
  kill();cur=id;st.last=id;save();var c=+id;
  $('chap').hidden=!c;$('game').hidden=id!=='game';$('consult').hidden=id!=='consult';
  $('gf').innerHTML=id==='game'?'<iframe src="https://hen-kalimian.github.io/writing-games/games/g4yir/index.html" title="משחק קריאה: קמץ ופתח" allow="autoplay; fullscreen" allowfullscreen></iframe>':'';
  if(c){var h=CH[c-1],u=VIMEO_PARTS[id];$('ck').textContent='פרק '+c+' מתוך '+N;$('ct').textContent=h[0];$('cs2').textContent=h[1];$('pimg').src='img/'+c+'.jpg?v=1';$('pimg').alt='פרק '+c+': '+h[0];
-  $('sum').innerHTML='';h[2].forEach(function(x){var l=document.createElement('li');l.textContent=x;$('sum').appendChild(l)});
   $('poster').hidden=false;$('poster').disabled=!u;$('poster').setAttribute('aria-label',u?'לניגון פרק '+c:'הסרטון יעלה בקרוב');$('go').hidden=!u;$('soon').hidden=!!u;$('ctl').hidden=!u;$('tick').hidden=!u;$('end').hidden=true;
+  var from=u&&st.pos[id]>5?st.pos[id]:0;$('res').hidden=!from;$('rt').textContent='ממשיכים מדקה '+mmss(from);line(from);
   $('prev').hidden=c===1;$('next').classList.toggle('wide',c===1);$('next').textContent=c<N?'לפרק הבא':'למשחק להתנסות'}
  draw();menu(false);if(location.hash!=='#'+id)history.pushState(null,'','#'+id);
  window.scrollTo(0,0);window.dispatchEvent(new Event('resize'));
  if(auto&&c&&VIMEO_PARTS[id])start()}
 function nextId(){return +cur<N?String(+cur+1):'game'}
 function sdk(cb){if(window.Vimeo)return cb();var s=document.createElement('script');s.src='https://player.vimeo.com/api/player.js';s.onload=cb;document.head.appendChild(s)}
-function start(){var my=++tok,id=cur,u=VIMEO_PARTS[id];if(!u)return;$('poster').hidden=true;$('end').hidden=true;
- var f=document.createElement('iframe');f.dataset.sg='1';f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.title='פרק '+id+': '+CH[id-1][0];f.src=u+(u.indexOf('?')<0?'?':'&')+'speed=1&playsinline=1&autoplay=1';$('frame').appendChild(f);
- sdk(function(){if(my!==tok)return;var p=player=new Vimeo.Player(f);seen=0;
+function start(){var my=++tok,id=cur,u=VIMEO_PARTS[id];if(!u)return;$('poster').hidden=true;$('end').hidden=true;$('res').hidden=true;
+ var from=st.pos[id]>5?st.pos[id]:0,tries=0;rdy=false;T=from;lastSave=from;
+ flush=function(){if(!rdy||my!==tok)return;var d=st.dur[id]||0;lastSave=T;st.pos[id]=d&&T/d>.97?0:Math.floor(T);save();draw()};
+ var f=document.createElement('iframe');f.dataset.sg='1';f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.title='פרק '+id+': '+CH[id-1][0];f.src=u+(u.indexOf('?')<0?'?':'&')+'speed=1&playsinline=1&autoplay=1'+(from?'#t='+from+'s':'');$('frame').appendChild(f);
+ sdk(function(){if(my!==tok)return;var p=player=new Vimeo.Player(f);
   p.on('play',function(){if(my!==tok)return;playing=true;$('pp').textContent='עצירה';$('end').hidden=true});
-  p.on('pause',function(){if(my!==tok)return;playing=false;$('pp').textContent='ניגון'});
-  p.on('timeupdate',function(e){if(my!==tok)return;if(Math.abs(e.seconds-lastSave)>4){lastSave=e.seconds;st.pos[id]=e.percent>.97?0:Math.floor(e.seconds);save()}if(e.percent>=.95&&!st.done[id])mark(id,true)});
-  p.on('ended',function(){if(my!==tok)return;playing=false;$('pp').textContent='ניגון';st.pos[id]=0;mark(id,true);$('et').textContent='סיימתם את פרק '+id;$('en').textContent=+id<N?'לפרק הבא: '+CH[id][0]:'למשחק להתנסות';$('end').hidden=false});
-  p.ready().then(function(){if(my!==tok)return;p.setPlaybackRate(+st.rate).catch(function(){});if(st.pos[id]>5)p.setCurrentTime(st.pos[id]).catch(function(){});p.play().catch(function(){})}).catch(function(){})})}
-function jump(d){if(player)Promise.all([player.getCurrentTime(),player.getDuration()]).then(function(a){return player.setCurrentTime(Math.max(0,Math.min(a[1]-1,a[0]+d)))}).catch(function(){})}
+  p.on('pause',function(){if(my!==tok)return;playing=false;$('pp').textContent='ניגון';flush()});
+  p.on('timeupdate',function(e){if(my!==tok)return;if(!rdy){if(from&&e.seconds<from-2&&tries++<5){p.setCurrentTime(from).catch(function(){});return}rdy=true}T=e.seconds;if(e.duration)st.dur[id]=e.duration;if(!drag)line(T);if(Math.abs(T-lastSave)>4)flush();if(e.percent>=.95&&!st.done[id])mark(id,true)});
+  p.on('ended',function(){if(my!==tok)return;playing=false;$('pp').textContent='ניגון';T=st.dur[id]||0;st.pos[id]=0;mark(id,true);$('et').textContent='סיימתם את פרק '+id;$('en').textContent=+id<N?'לפרק הבא: '+CH[id][0]:'למשחק להתנסות';$('end').hidden=false});
+  p.ready().then(function(){if(my!==tok)return;p.setPlaybackRate(+st.rate).catch(function(){});p.getDuration().then(function(d){if(my===tok&&d){st.dur[id]=d;line(T)}}).catch(function(){});if(from)p.setCurrentTime(from).catch(function(){});p.play().catch(function(){})}).catch(function(){})})}
+function jump(d){rdy=true;if(player)Promise.all([player.getCurrentTime(),player.getDuration()]).then(function(a){return player.setCurrentTime(Math.max(0,Math.min(a[1]-1,a[0]+d)))}).catch(function(){})}
 function toggle(){if(!player){if(!$('poster').hidden)start();return}playing?player.pause():player.play()}
 function isFs(){return document.fullscreenElement===$('stage')||document.webkitFullscreenElement===$('stage')||$('stage').classList.contains('fake')}
 function fsDraw(){$('fst').textContent=isFs()?'חזרה לקורס':'מסך גדול'}
@@ -183,6 +195,10 @@ $('mo').onclick=function(){menu(true);$('mc').focus()};$('mc').onclick=$('shade'
 $('poster').onclick=start;$('pp').onclick=toggle;$('bk').onclick=function(){jump(-10)};$('fw').onclick=function(){jump(10)};
 $('prev').onclick=function(){go(+cur-1)};$('next').onclick=function(){go(nextId(),true)};
 $('en').onclick=function(){if(+cur===N)exitFs();go(nextId(),true)};$('er').onclick=function(){$('end').hidden=true;if(player)player.setCurrentTime(0).then(function(){player.play()})};
+$('rs').onclick=function(){st.pos[cur]=0;save();draw();start()};
+$('sk').oninput=function(){drag=true;line(+this.value)};
+$('sk').onchange=function(){var v=+this.value;drag=false;T=v;rdy=true;if(player)player.setCurrentTime(Math.min(v,(st.dur[cur]||v+1)-1)).catch(function(){});else{st.pos[cur]=v;save();start()}};
+window.addEventListener('pagehide',function(){if(flush)flush()});document.addEventListener('visibilitychange',function(){if(document.hidden&&flush)flush()});
 $('tick').onclick=function(){mark(cur,!st.done[cur])};
 document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){menu(false);if($('stage').classList.contains('fake'))fake(false)}if(/INPUT|BUTTON|A/.test(e.target.tagName)||!player)return;if(e.key===' '){e.preventDefault();toggle()}if(e.key==='ArrowRight')jump(10);if(e.key==='ArrowLeft')jump(-10)});
