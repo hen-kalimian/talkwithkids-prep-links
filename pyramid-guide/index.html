@@ -65,7 +65,7 @@ ul{list-style:none}
 .allok{margin-bottom:16px;background:var(--mint);border-radius:20px;padding:14px 20px;text-align:center;font-weight:700;font-size:18px}
 .gf{aspect-ratio:4/3;width:100%;max-height:78vh;border-radius:20px;overflow:hidden;border:2px solid var(--line);background:#fff;position:relative}.gf iframe{width:100%;height:100%;border:0;display:block}
 .gm{margin:14px 0 0;font-size:17px;text-align:center}.consult{text-align:center}.cs{font-size:18px;max-width:620px;margin:0 auto 16px}
-#cf{display:flex;flex-direction:column;gap:12px;max-width:420px;margin:0 auto}#cf input{font:600 18px Rubik,Arial,sans-serif;padding:13px 16px;border:2px solid var(--line);border-radius:16px;background:#FFF8FB;text-align:right;width:100%}#cf button{justify-content:center}
+
 .err{color:var(--deep);font-weight:700}.ok{display:none;font:800 20px Rubik,Arial,sans-serif;color:var(--deep);margin-top:10px}
 footer{grid-column:1/-1;text-align:center;font-size:14px;color:#7a4f5b;max-width:860px;margin:0 auto}
 .top{display:none}.shade{display:none}
@@ -119,8 +119,7 @@ footer{grid-column:1/-1;text-align:center;font-size:14px;color:#7a4f5b;max-width
   <div class="nav"><a class="btn pri wide" href="https://www.talkwithkids.co.il/course?utm_source=reading_kit&amp;utm_medium=guide&amp;utm_campaign=game" target="_blank" rel="noopener">לתוכנית המלאה ולמשחקים</a><button class="btn sec" data-go="8">חזרה לפרק 8</button><button class="btn sec" data-go="consult">לשיחת ייעוץ</button></div></section>
  <section class="panel consult" id="consult" hidden><h2 style="color:var(--deep);font-size:clamp(23px,3vw,32px);font-weight:800;margin-bottom:8px">שיחת ייעוץ</h2>
 <p class="cs">אם הילד שלך מתקשה בקריאה או בזיהוי אותיות ותרצי שנבדוק האם הוא מתאים לתוכניות הדיגיטליות של "קוראים בקלות", השאירי פרטים.</p>
-<form id="cf" autocomplete="off"><input id="cn" type="text" maxlength="30" placeholder="שם מלא" required><input id="cp" type="tel" inputmode="numeric" maxlength="10" placeholder="טלפון נייד" required><div class="err" id="ce"></div><button type="submit" class="btn pri">השאירי פרטים</button></form>
-<div class="ok" id="co">תודה! חן תחזור אלייך בהקדם</div>
+<div class="nav"><a class="btn pri wide" id="toCall" href="https://www.talkwithkids.co.il/call?utm_source=reading_kit&amp;utm_medium=guide&amp;utm_campaign=consult">לתיאום שיחת ייעוץ</a></div>
   <div class="nav"><button class="btn sec wide" data-go="1">חזרה לפרקים</button></div></section>
 </main>
 <footer>© כל הזכויות שמורות לחן קלימיאן. ההדרכה וערכת הקריאה הראשונה שלי מיועדות לרוכשי הערכה בלבד. אין להעתיק, להקליט, לצלם, להפיץ או לשתף אותן, גם לא חלקים מהן, ללא אישור בכתב. הפצה ללא רשות אסורה לפי חוק זכות יוצרים.</footer>
@@ -207,6 +206,6 @@ drawRate();history.replaceState(null,'','#'+(location.hash.slice(1)||st.last));g
 })();
 document.addEventListener("contextmenu",function(e){e.preventDefault()});
 </script>
-<script>(function(){var U='https://services.leadconnectorhq.com/hooks/Qt9lEQiyh8wgVPJM4d6Q/webhook-trigger/IPLf6rtiqTlvJzPuPX2T';document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('cn').value.trim(),p=document.getElementById('cp').value.replace(/[^0-9]/g,''),er=document.getElementById('ce');if(!n){er.textContent='נא לכתוב את השם';return}if(!/^05[0-9]{8}$/.test(p)){er.textContent='יש להכניס מספר טלפון נייד תקין (10 ספרות, מתחיל ב-05)';return}er.textContent='';try{var f=document.createElement('iframe');f.name='h'+Date.now();f.style.display='none';document.body.appendChild(f);var fm=document.createElement('form');fm.method='POST';fm.action=U;fm.target=f.name;fm.style.display='none';[['name',n],['phone',p],['source','consult-pyramid-guide']].forEach(function(a){var i=document.createElement('input');i.type='hidden';i.name=a[0];i.value=a[1];fm.appendChild(i)});document.body.appendChild(fm);fm.submit()}catch(x){}document.getElementById('cf').style.display='none';document.getElementById('co').style.display='block'})})();</script>
+
 <script src="https://hen-kalimian.github.io/writing-games/scroll-guard.js"></script>
 </body></html>
